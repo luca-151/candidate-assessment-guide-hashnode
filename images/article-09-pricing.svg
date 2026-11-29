@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">I PREZZI, QUANDO SONO PUBBLICI</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Solo TestGorilla pubblica il listino</text>
+<text x="70" y="270" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#1A1A1A">TestGorilla Free</text>
+<rect x="380" y="240" width="8" height="36" fill="#8C2F39"/>
+<text x="410" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8C2F39">0 dollari al mese</text>
+<text x="70" y="360" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#1A1A1A">TestGorilla Core</text>
+<rect x="380" y="330" width="330" height="36" fill="#8C2F39"/>
+<text x="730" y="360" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8C2F39">da 215 dollari al mese</text>
+<text x="70" y="450" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#1A1A1A">TestGorilla Plus</text>
+<rect x="380" y="420" width="700" height="36" fill="#8C2F39"/>
+<text x="380" y="490" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8C2F39">da 520 dollari al mese</text>
+<text x="70" y="570" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">SHL e Aon non pubblicano prezzi: preventivo su richiesta,</text>
+<text x="70" y="612" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">SHL mostra un listino per referto solo dopo la registrazione.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: pagina dei prezzi di TestGorilla e confronto dei fornitori, novembre 2026. Piani annuali.</text>
+</svg>
