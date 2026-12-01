@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">PAGATO CONTRO NON PAGATO, NACE</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Lo stage pagato vale di più</text>
+<line x1="70" y1="200" x2="1130" y2="200" stroke="#8C2F39" stroke-width="3"/>
+<text x="70" y="260" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Misura</text>
+<text x="560" y="260" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Stage pagato</text>
+<text x="880" y="260" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Stage non pagato</text>
+<line x1="70" y1="280" x2="1130" y2="280" stroke="#8C2F39" stroke-width="1"/>
+<text x="70" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Offerte di lavoro prima della laurea</text>
+<text x="560" y="340" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#8C2F39">1,61</text>
+<text x="880" y="340" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#1A1A1A">0,94</text>
+<text x="70" y="420" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Stipendio iniziale mediano</text>
+<text x="560" y="420" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#8C2F39">62.500 $</text>
+<text x="880" y="420" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#1A1A1A">42.500 $</text>
+<text x="70" y="500" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Retribuzione media oraria dello stage</text>
+<text x="560" y="500" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#8C2F39">23,35 $</text>
+<text x="880" y="500" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#1A1A1A">0 $</text>
+<text x="70" y="580" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Quota di stage retribuiti (classe 2024)</text>
+<text x="560" y="580" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#8C2F39">57%</text>
+<text x="880" y="580" font-family="Helvetica, Arial, sans-serif" font-size="26" fill="#1A1A1A">43%</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: NACE Student Survey 2024 e 2026, NACE Guide to Compensation 2026.</text>
+</svg>
