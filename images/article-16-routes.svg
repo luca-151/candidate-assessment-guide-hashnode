@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">A CHI CHIEDERE, FORNITORE PER FORNITORE</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">La richiesta va fatta prima di iniziare</text>
+<rect x="70" y="210" width="1060" height="95" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="100" y="252" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8C2F39">Arctic Shores</text>
+<text x="100" y="288" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A">Autodichiarazione in piattaforma, oppure email di supporto. Mai dopo l'inizio.</text>
+<rect x="70" y="325" width="1060" height="95" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="100" y="367" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8C2F39">HireVue</text>
+<text x="100" y="403" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A">Link nella prima pagina del colloquio per il tempo extra; resto al recruiter.</text>
+<rect x="70" y="440" width="1060" height="95" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="100" y="482" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8C2F39">SHL</text>
+<text x="100" y="518" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A">Al recruiter il prima possibile. Decide l'azienda, non il fornitore.</text>
+<rect x="70" y="555" width="1060" height="95" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="100" y="597" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#8C2F39">Cappfinity</text>
+<text x="100" y="633" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A">Al team di selezione dell'azienda. Piattaforma WCAG, screen reader, caratteri regolabili.</text>
+<text x="70" y="685" font-family="Helvetica, Arial, sans-serif" font-size="18" fill="#5A544C">Fonte: centri assistenza di Arctic Shores, HireVue, SHL e Cappfinity, dicembre 2026.</text>
+</svg>
