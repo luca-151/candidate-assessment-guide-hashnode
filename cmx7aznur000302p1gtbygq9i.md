@@ -73,6 +73,8 @@ La piattaforma Cappfinity è costruita tenendo conto degli standard WCAG, lo sta
 
 L'accessibilità è diventata anche un criterio di qualità riconosciuto nel settore: Sky e Cappfinity hanno vinto il premio Best Assessment and Selection Process agli ISE Awards 2025, e l'Institute of Student Employers racconta che l'accessibilità è stata costruita nelle valutazioni fin dall'inizio, con progetti adatti ai candidati neurodivergenti e adeguamenti ragionevoli o valutazioni alternative disponibili a ogni fase.
 
+![A chi chiedere, fornitore per fornitore: la richiesta va fatta prima di iniziare](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-16-routes.svg align="center")
+
 ## Cosa chiedere: una lista concreta
 
 La richiesta funziona meglio quando è specifica. Queste sono le richieste più comuni, tutte citate nelle pagine dei fornitori:
