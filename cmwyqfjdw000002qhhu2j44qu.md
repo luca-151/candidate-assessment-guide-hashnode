@@ -21,7 +21,7 @@ Now look at what actually happened to hiring. Harvard Business School and the Bu
 
 Both sets of numbers can be true at once. That is the story of skills-based hiring in 2026: a real shift, adopted unevenly, and often announced far more boldly than it is practised.
 
-![The promise and the practice: 85% of employers say they use skills-based hiring, while fewer than 1 in 700 hires came from dropped degree requirements](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-04-gap.svg)
+![The promise and the practice: 85% of employers say they use skills-based hiring, while fewer than 1 in 700 hires came from dropped degree requirements](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-04-gap.svg align="center")
 
 ## What skills-based hiring actually means
 
@@ -31,13 +31,15 @@ At the lightest end, an employer removes the degree requirement from a job posti
 
 The TestGorilla survey shows where most employers sit on that spectrum. 76% use skills tests at some stage, but only 36% test candidates before screening resumes, and 67% still use resumes. In other words, for most employers, skills testing is an extra step inside a traditional process, not a replacement for it. The iCIMS Workforce Report of June 2025 found the same tension from the recruiter side: 95% of recruiters surveyed said they used skills-based practices, but only 28% ranked skills as the leading factor for entry-level candidates, behind experience at 37% and education at 34%.
 
+For a small employer, the shift also changes the maths behind a hire. Before a posting goes out, the cost of the role, the payroll behind it and the price of getting it wrong all need working out, and free [hr calculators](https://smallhrtools.com/) can run those figures in a few minutes.
+
 None of this makes skills-based hiring a fiction. It makes it a partial reform, and candidates who understand which end of the spectrum an employer sits on have a large advantage over candidates who take the headline at face value.
 
 ## The gap between policy and practice
 
 The Harvard and Burning Glass researchers sorted the companies they studied into three groups, and the split is where the argument lands.
 
-![Three kinds of adopter: 37% genuine adopters, 45% in name only, 18% backsliders](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-04-adopters.svg)
+![Three kinds of adopter: 37% genuine adopters, 45% in name only, 18% backsliders](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-04-adopters.svg align="center")
 
 **37% were genuine adopters.** Nearly all of the actual change in hiring behaviour happened at just over a third of the firms studied. These companies retrained hiring managers, rebuilt screening, and hired measurably more workers without degrees. The report names Apple, Cigna, ExxonMobil, General Motors, Koch Industries, Target, Tyson Foods, Walmart, Yelp, the State of Minnesota and the City of Denver among the firms whose behaviour changed.
 
@@ -85,10 +87,10 @@ We will keep tracking the numbers as new surveys land, and we will say when a he
 
 ## Sources
 
-- TestGorilla, The State of Skills-Based Hiring 2025 (survey of 1,084 employers and 1,076 job seekers in the US and UK, April 2025), via testgorilla.com and independent summaries.
-- Fuller, J., Sigelman, M. and Martin, A., Skills-Based Hiring: The Long Road from Pronouncements to Practice, Burning Glass Institute and Harvard Business School, February 2024; summary at hbs.edu.
+- TestGorilla, The State of Skills-Based Hiring 2025 (survey of 1,084 employers and 1,076 job seekers in the US and UK, April 2025), via [testgorilla.com](http://testgorilla.com) and independent summaries.
+- Fuller, J., Sigelman, M. and Martin, A., Skills-Based Hiring: The Long Road from Pronouncements to Practice, Burning Glass Institute and Harvard Business School, February 2024; summary at [hbs.edu](http://hbs.edu).
 - National Association of Colleges and Employers, Job Outlook 2026 survey, as reported in 2026.
 - World Economic Forum, Future of Jobs Report 2025.
-- iCIMS Workforce Report, June 2025, as reported by Research.com.
+- iCIMS Workforce Report, June 2025, as reported by [Research.com](http://Research.com).
 - Accenture apprenticeship programme reporting, 2026; IBM apprenticeship programme and IBM talent disclosures via CNBC; EY degree requirement removal, 2016.
 - Pennsylvania and Maryland state hiring changes, as reported in 2026.
