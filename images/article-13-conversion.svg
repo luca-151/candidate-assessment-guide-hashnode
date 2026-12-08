@@ -1,20 +1,20 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">IL FUNNEL DELLO STAGE, NACE 2026</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Da stagista ad assunto: il 63,1%</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">THE INTERNSHIP FUNNEL, NACE 2026</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">From intern to hire: 63.1%</text>
 <line x1="70" y1="200" x2="1130" y2="200" stroke="#8C2F39" stroke-width="3"/>
-<text x="70" y="260" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Fase</text>
-<text x="700" y="260" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Quota degli stagisti idonei</text>
+<text x="70" y="260" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Stage</text>
+<text x="700" y="260" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Share of eligible interns</text>
 <line x1="70" y1="280" x2="1130" y2="280" stroke="#8C2F39" stroke-width="1"/>
-<text x="70" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Riceve un'offerta di lavoro</text>
+<text x="70" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Receives a job offer</text>
 <rect x="700" y="300" width="244" height="34" fill="#8C2F39"/>
-<text x="1130" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A" text-anchor="end">71,8%</text>
-<text x="70" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Accetta l'offerta ricevuta</text>
+<text x="1130" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A" text-anchor="end">71.8%</text>
+<text x="70" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Accepts the offer received</text>
 <rect x="700" y="390" width="300" height="34" fill="#8C2F39"/>
-<text x="1130" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A" text-anchor="end">88,3%</text>
-<text x="70" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Diventa dipendente a tempo pieno</text>
+<text x="1130" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A" text-anchor="end">88.3%</text>
+<text x="70" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#1A1A1A">Becomes a full-time employee</text>
 <rect x="700" y="480" width="215" height="34" fill="#8C2F39"/>
-<text x="1130" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A" text-anchor="end">63,1%</text>
-<text x="70" y="600" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Il tasso di conversione più alto degli ultimi cinque anni, in crescita di quasi 13 punti.</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: NACE 2026 Internship and Co-op Report, 284 datori di lavoro USA, ciclo 2024-25.</text>
+<text x="1130" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A" text-anchor="end">63.1%</text>
+<text x="70" y="600" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">The highest conversion rate in five years, up almost 13 points.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: NACE 2026 Internship and Co-op Report, 284 US employers, 2024-25 cycle.</text>
 </svg>
