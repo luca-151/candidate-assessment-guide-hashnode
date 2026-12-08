@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">LA STORIA DEL PROGRAMMA</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Da 22 apprendisti a un programma globale</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">THE PROGRAM'S STORY</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">From 22 apprentices to a global program</text>
 <line x1="70" y1="360" x2="1130" y2="360" stroke="#8C2F39" stroke-width="3"/>
 <circle cx="150" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="360" cy="360" r="10" fill="#8C2F39"/>
@@ -9,20 +9,20 @@
 <circle cx="780" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="990" cy="360" r="10" fill="#8C2F39"/>
 <text x="150" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2016</text>
-<text x="150" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Il Regno Unito apre</text>
-<text x="150" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">le candidature, con Ada</text>
+<text x="150" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">The UK opens</text>
+<text x="150" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">applications, with Ada</text>
 <text x="360" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2020</text>
-<text x="360" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Primo apprendistato</text>
-<text x="360" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">federale USA: 22 apprendisti</text>
+<text x="360" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">First US federal</text>
+<text x="360" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">apprenticeship: 22 apprentices</text>
 <text x="570" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2020</text>
-<text x="570" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Google annuncia</text>
-<text x="570" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">centinaia di posti</text>
+<text x="570" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Google announces</text>
+<text x="570" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">hundreds of places</text>
 <text x="780" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2021</text>
-<text x="780" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Pichai: centinaia di</text>
-<text x="780" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">apprendisti negli anni a venire</text>
+<text x="780" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Pichai: hundreds of</text>
+<text x="780" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">apprentices in the years ahead</text>
 <text x="990" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2026</text>
-<text x="990" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Coorte USA febbraio</text>
-<text x="990" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">2027: scadenza 21 settembre</text>
-<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Circa 80% del tempo sul lavoro, 20% di formazione; negli USA il programma è registrato presso il Department of Labor.</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: blog ufficiale di Google, BMCC, annunci di Google Careers, 2016-2026.</text>
+<text x="990" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">US February 2027</text>
+<text x="990" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">cohort: deadline 21 September</text>
+<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">About 80% of time on the job, 20% in training; in the US the program is registered with the Department of Labor.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: Google's official blog, BMCC, Google Careers postings, 2016-2026.</text>
 </svg>
