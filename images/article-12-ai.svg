@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">L'IA NELLE ASSUNZIONI, ISE 2026</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">I datori la temono, ma non la usano</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">AI IN HIRING, ISE 2026</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Employers fear it, but do not use it</text>
 <rect x="70" y="200" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="110" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">66%</text>
-<text x="110" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">dei datori ha visto IA non</text>
-<text x="110" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">autorizzata durante i colloqui</text>
+<text x="110" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">of employers saw unauthorised</text>
+<text x="110" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">AI during interviews</text>
 <rect x="610" y="200" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="650" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">47%</text>
-<text x="650" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">ha visto IA non autorizzata</text>
-<text x="650" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">nelle valutazioni online</text>
+<text x="650" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">saw unauthorised AI</text>
+<text x="650" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">in online assessments</text>
 <rect x="70" y="420" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="110" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">16%</text>
-<text x="110" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">dei datori usa l'IA nella</text>
-<text x="110" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">selezione oggi</text>
+<text x="110" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">of employers use AI in</text>
+<text x="110" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">selection today</text>
 <rect x="610" y="420" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="650" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">29%</text>
-<text x="650" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">la introdurrà nella selezione</text>
-<text x="650" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">entro il prossimo anno</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: ISE Student Recruitment Survey 2026, 155 datori di lavoro, ottobre 2026.</text>
+<text x="650" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">will introduce it in selection</text>
+<text x="650" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">within the next year</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: ISE Student Recruitment Survey 2026, 155 employers, October 2026.</text>
 </svg>
