@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">LA REGOLAZIONE DELL'IA NELLE ASSUNZIONI</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Dal reclamo alla legge, in sette anni</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">REGULATING AI IN HIRING</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">From complaint to law, in seven years</text>
 <line x1="70" y1="360" x2="1130" y2="360" stroke="#8C2F39" stroke-width="3"/>
 <circle cx="110" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="245" cy="360" r="10" fill="#8C2F39"/>
@@ -12,29 +12,29 @@
 <circle cx="920" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="1085" cy="360" r="10" fill="#8C2F39"/>
 <text x="110" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2019</text>
-<text x="110" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Reclamo EPIC alla FTC</text>
-<text x="110" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">contro HireVue</text>
+<text x="110" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">EPIC complaint to the FTC</text>
+<text x="110" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">against HireVue</text>
 <text x="245" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2021</text>
-<text x="245" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">HireVue abbandona</text>
-<text x="245" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">l'analisi facciale</text>
+<text x="245" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">HireVue drops</text>
+<text x="245" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">facial analysis</text>
 <text x="380" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2021</text>
-<text x="380" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">New York approva</text>
-<text x="380" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">la Local Law 144</text>
+<text x="380" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">New York passes</text>
+<text x="380" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Local Law 144</text>
 <text x="515" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2023</text>
-<text x="515" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Mobley contro Workday,</text>
-<text x="515" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">ricorso depositato</text>
+<text x="515" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Mobley v. Workday,</text>
+<text x="515" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">complaint filed</text>
 <text x="650" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2023</text>
-<text x="650" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Applicazione della</text>
+<text x="650" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Enforcement of</text>
 <text x="650" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Local Law 144</text>
 <text x="785" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2024</text>
-<text x="785" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Entra in vigore</text>
-<text x="785" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">l'AI Act dell'UE</text>
+<text x="785" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">EU AI Act</text>
+<text x="785" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">takes effect</text>
 <text x="920" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2025</text>
-<text x="920" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Azione collettiva per</text>
-<text x="920" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">età certificata</text>
+<text x="920" y="292" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Age class action</text>
+<text x="920" y="320" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">certified</text>
 <text x="1085" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2027</text>
-<text x="1085" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">Obblighi UE per gli</text>
-<text x="1085" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">usi ad alto rischio</text>
-<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">La data UE è stata spostata dal 2 agosto 2026 al 2 dicembre 2027.</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: testi di legge, atti giudiziari e annunci dei fornitori, 2019-2026.</text>
+<text x="1085" y="472" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">EU obligations for</text>
+<text x="1085" y="500" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#1A1A1A" text-anchor="middle">high-risk uses</text>
+<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">The EU date was moved from 2 August 2026 to 2 December 2027.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: legislation, court filings and vendor announcements, 2019-2026.</text>
 </svg>
