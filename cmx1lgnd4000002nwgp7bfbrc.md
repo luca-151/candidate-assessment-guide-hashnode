@@ -1,92 +1,92 @@
 ---
-title: "SHL, Aon e TestGorilla: le valutazioni non ludiche, spiegate"
+title: "SHL, Aon and TestGorilla: non-game assessments, explained"
 datePublished: 2026-11-29T08:45:42.036Z
 cuid: cmx1lgnd4000002nwgp7bfbrc
-slug: shl-aon-e-testgorilla-le-valutazioni-non-ludiche-spiegate
+slug: shl-aon-testgorilla-non-game-assessments-explained
 cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/8ca48982-af68-4554-b90c-4e7671da3e7a.jpg
 
 ---
 
-# SHL, Aon e TestGorilla: le valutazioni non ludiche, spiegate
+# SHL, Aon and TestGorilla: non-game assessments, explained
 
-*Ultimo controllo: 29 novembre 2026 · 8 min di lettura*
+*Last checked: 29 November 2026 · 8 min read*
 
-> **Come trattiamo questo tema.** Questo è un articolo di confronto e spiegazione. Ogni dato viene da una fonte nominata: le schede dei fornitori, le loro pagine dei prezzi o le guide di preparazione che le hanno verificate. Dove i formati variano a seconda del datore di lavoro o della versione, il testo lo dice. I prezzi sono quelli pubblicati a novembre 2026 e vanno ricontrollati al momento dell'uso.
+> **How we cover this topic.** This is a comparison and explainer article. Every fact comes from a named source: the vendors' factsheets, their pricing pages or the preparation guides that checked them. Where formats vary by employer or version, the text says so. Prices are those published in November 2026 and should be rechecked at the time of use.
 
-## Prima dei giochi, c'erano i test
+## Before the games, there were the tests
 
-Prima che i giochi di HireVue e Arctic Shores diventassero il volto delle valutazioni per laureandi, le assunzioni passavano da un'altra famiglia di strumenti: i test classici di ragionamento e i questionari di personalità. Non sono spariti. Sono ancora quelli che la maggior parte dei grandi datori di lavoro usa per i primi screening, e sono quelli che un candidato ha più probabilità di incontrare.
+Before HireVue and Arctic Shores games became the face of graduate assessments, hiring ran on another family of tools: classic reasoning tests and personality questionnaires. They have not gone away. They are still what most large employers use for first screenings, and they are the ones a candidate is most likely to meet.
 
-Tre editori dominano questo spazio, con tre filosofie diverse. SHL vende profondità scientifica e un catalogo costruito in decenni. Aon, che ha acquisito l'editore tedesco cut-e, vende velocità e modularità. TestGorilla vende ampiezza e un prezzo pubblicato, con un piano gratuito per iniziare. Questo articolo spiega cosa misura ciascuno, quanto dura, quanto costa e per chi è fatto.
+Three publishers dominate this space, with three different philosophies. SHL sells scientific depth and a catalogue built over decades. Aon, which acquired the German publisher cut-e, sells speed and modularity. TestGorilla sells breadth and a published price, with a free plan to start. This article explains what each one measures, how long it takes, how much it costs and who it is made for.
 
-## SHL: l'editore storico
+## SHL: the historic publisher
 
-SHL è uno dei maggiori editori di test al mondo, e il suo catalogo è quello con la storia più lunga. Secondo le pagine dell'azienda, verificate dalle guide di preparazione, oltre 10.000 aziende usano i suoi strumenti e ogni anno vengono sostenute circa 45 milioni di valutazioni SHL. È il fornitore che si incontra più spesso nelle grandi banche, nelle società di consulenza e nella pubblica amministrazione.
+SHL is one of the largest test publishers in the world, and its catalogue is the one with the longest history. According to the company's pages, checked by preparation guides, more than 10,000 companies use its tools and around 45 million SHL assessments are taken every year. It is the vendor most often met in large banks, consulting firms and the public sector.
 
-Il test che la maggior parte dei candidati incontra è il Verify G+, il test di abilità generale. È un test adattivo che mescola tre tipi di ragionamento in un'unica sessione: 30 domande in 36 minuti, dieci di ragionamento numerico, dieci di ragionamento deduttivo e dieci di ragionamento induttivo. Adattivo significa che la difficoltà delle domande successive dipende dalle risposte date, quindi due candidati non vedono mai la stessa sequenza. Con circa 72 secondi a domanda, il ritmo è la vera difficoltà: le domande di logica e di processo si possono risolvere in 30-60 secondi, ma quelle con due tabelle possono richiederne facilmente due minuti.
+The test most candidates meet is the Verify G+, the general ability test. It is an adaptive test that mixes three types of reasoning in a single session: 30 questions in 36 minutes, ten numerical reasoning, ten deductive reasoning and ten inductive reasoning. Adaptive means the difficulty of later questions depends on the answers given, so two candidates never see the same sequence. At around 72 seconds per question, pace is the real difficulty: logic and process questions can be solved in 30-60 seconds, but those with two tables can easily take two minutes.
 
-Esiste anche una versione interattiva, Verify Interactive G+, che misura le stesse tre abilità con item in cui si costruisce la risposta, trascinando, ordinando o compilando, invece di scegliere da un elenco. Secondo le schede di SHL ha fino a 24 item negli stessi 36 minuti. Accanto al G+ esistono i test Verify per singola abilità: numerico, verbale, induttivo e deduttivo, ciascuno con i propri limiti di tempo, in genere tra i 17 e i 25 minuti.
+There is also an interactive version, Verify Interactive G+, which measures the same three abilities with items where you build the answer, by dragging, ordering or filling in, instead of choosing from a list. According to SHL's factsheets it has up to 24 items in the same 36 minutes. Alongside the G+ there are the Verify tests for single abilities: numerical, verbal, inductive and deductive, each with its own time limits, generally between 17 and 25 minutes.
 
-L'altro pilastro di SHL è l'OPQ32r, il questionario di personalità. È uno strumento completamente diverso: 104 blocchi di tre affermazioni, da ordinare in base a quanto descrivono il candidato, senza limite di tempo, in circa 15-25 minuti. Misura 32 tratti raggruppati in tre aree, rapporti con le persone, stile di pensiero, sentimenti ed emozioni, e non ha risposte giuste o sbagliate. Spesso viene somministrato nella stessa convocazione del Verify, insieme al questionario motivazionale MQ e a test di giudizio situazionale.
+SHL's other pillar is the OPQ32r, the personality questionnaire. It is a completely different tool: 104 blocks of three statements, to be ranked by how well they describe the candidate, with no time limit, in about 15-25 minutes. It measures 32 traits grouped into three areas, relationships with people, thinking style, feelings and emotions, and has no right or wrong answers. It is often administered in the same sitting as the Verify, together with the MQ motivational questionnaire and situational judgement tests.
 
-Sul prezzo, SHL non pubblica un listino. Le guide che hanno confrontato i fornitori riportano che SHL mostra prezzi reali per referto, ma solo dopo aver creato un account gratuito. Per un datore di lavoro il prezzo dipende dal volume e dal contratto; per un candidato la conseguenza pratica è semplice: non si può sapere in anticipo quanto costa, e non è un costo che il candidato paga.
+On price, SHL publishes no price list. Guides that have compared vendors report that SHL shows real prices per report, but only after creating a free account. For an employer the price depends on volume and contract; for a candidate the practical consequence is simple: you cannot know in advance how much it costs, and it is not a cost the candidate pays.
 
-## Aon: i moduli brevi di cut-e
+## Aon: the short cut-e modules
 
-Aon Assessment Solutions nasce come cut-e, un editore tedesco fondato ad Amburgo nel 2002 e acquisito da Aon nel maggio 2017. Entrambi i nomi compaiono ancora negli inviti e negli annunci, e indicano la stessa famiglia di test.
+Aon Assessment Solutions started as cut-e, a German publisher founded in Hamburg in 2002 and acquired by Aon in May 2017. Both names still appear in invitations and announcements, and they indicate the same family of tests.
 
-La filosofia di Aon è modulare: non esiste un unico test Aon. Il datore di lavoro sceglie una manciata di moduli brevi da un ampio catalogo, quindi la batteria di un candidato può essere completamente diversa da quella di un altro candidato per lo stesso ruolo. I moduli principali sono la famiglia scales, con scales numerical, scales verbal, scales ix e scales clx per il ragionamento induttivo, e le sfide, come switchChallenge e gapChallenge, per il ragionamento deduttivo.
+Aon's philosophy is modular: there is no single Aon test. The employer picks a handful of short modules from a large catalogue, so one candidate's battery can be completely different from another candidate's for the same role. The main modules are the scales family, with scales numerical, scales verbal, scales ix and scales clx for inductive reasoning, and the challenges, such as switchChallenge and gapChallenge, for deductive reasoning.
 
-I singoli moduli sono brevi e intensi, in genere da 5 a 15 minuti ciascuno. Nelle sessioni osservate nell'autunno 2026, i test induttivo e verbale duravano esattamente 6 minuti ciascuno: il test verbale presentava 18 affermazioni da giudicare come vere, false o non deducibili dal testo, mentre il test induttivo chiedeva di trovare la regola nascosta in una serie di griglie. Le versioni più vecchie degli stessi test avevano formati diversi, per esempio 37 domande in 12 minuti per il numerico, quindi il formato esatto dipende dalla versione che il datore di lavoro usa. Ciò che non cambia è il principio: i test sono costruiti in modo che non si riesca a finire ogni domanda, e la velocità conta quanto la precisione.
+Individual modules are short and intense, generally 5 to 15 minutes each. In sessions observed in autumn 2026, the inductive and verbal tests lasted exactly 6 minutes each: the verbal test presented 18 statements to judge as true, false or cannot tell from the text, while the inductive test asked for the hidden rule in a series of grids. Older versions of the same tests had different formats, for example 37 questions in 12 minutes for the numerical test, so the exact format depends on the version the employer uses. What does not change is the principle: the tests are built so that you cannot finish every question, and speed counts as much as accuracy.
 
-Il dettaglio che distingue Aon dagli altri due editori è il punteggio formula. Nella maggior parte dei moduli cognitivi, una risposta corretta vale un punto, una risposta errata toglie una frazione di punto, spesso un terzo o un quarto, e una risposta in bianco non costa nulla. Tirare a indovinare, in questo sistema, abbassa attivamente il punteggio. I risultati vengono espressi in percentili rispetto a un gruppo normativo per paese e ruolo.
+The detail that sets Aon apart from the other two publishers is the formula score. In most cognitive modules, a correct answer is worth one point, a wrong answer takes away a fraction of a point, often a third or a quarter, and a blank answer costs nothing. Guessing, in this system, actively lowers the score. Results are expressed in percentiles against a norm group by country and role.
 
-Aon non pubblica prezzi in nessun punto. Tra i datori di lavoro che usano i suoi test per laureandi e analisti ci sono Deutsche Bank, BNP Paribas, Nomura e UBS, che assegna fino a quattro moduli a seconda dell'area di business. Per il candidato, la conseguenza è la stessa di SHL: il prezzo non è un suo problema, ma nemmeno un'informazione disponibile.
+Aon publishes no prices anywhere. Among the employers that use its tests for graduates and analysts are Deutsche Bank, BNP Paribas, Nomura and UBS, which assigns up to four modules depending on the business area. For the candidate, the consequence is the same as with SHL: the price is not their problem, but neither is it available information.
 
-![I tre editori a colpo d'occhio: SHL con Verify G+ e OPQ32r, Aon con i moduli scales, TestGorilla con oltre 350 test](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-09-glance.svg align="center")
+![The three publishers at a glance: SHL with Verify G+ and OPQ32r, Aon with the scales modules, TestGorilla with over 350 tests](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-09-glance.svg)
 
-## TestGorilla: la libreria con il prezzo in vista
+## TestGorilla: the library with the price on show
 
-TestGorilla è l'editore più giovane dei tre e il più diverso nel modello. Non vende un test, vende una libreria: oltre 350 test tra abilità cognitive, personalità, competenze di ruolo, lingue, coding e, più di recente, dimestichezza con l'IA, più colloqui video con IA e simulazioni di lavoro. Il datore di lavoro combina fino a cinque test in un'unica valutazione.
+TestGorilla is the youngest of the three publishers and the most different in model. It does not sell a test, it sells a library: over 350 tests across cognitive ability, personality, role skills, languages, coding and, more recently, AI familiarity, plus AI video interviews and job simulations. The employer combines up to five tests in a single assessment.
 
-La differenza più visibile è il prezzo, pubblicato sulla pagina dei prezzi e verificato a novembre 2026. Il piano gratuito costa zero dollari e comprende 10 crediti al mese, 5 test essenziali senza limiti e oltre 180 test con uso limitato. Il piano Core parte da 215 dollari al mese, con fatturazione annuale, e comprende l'intera libreria di oltre 350 test. Il piano Plus parte da 520 dollari al mese, con fatturazione annuale, e aggiunge colloqui con IA, simulazioni di lavoro, test personalizzati, sfide di coding, verifica dell'identità e integrazioni con gli ATS e via API. Un test premium, una domanda video o una verifica dell'identità costano 1 credito per candidato.
+The most visible difference is the price, published on the pricing page and checked in November 2026. The free plan costs zero dollars and includes 10 credits a month, 5 essential tests unlimited and over 180 tests with limited use. The Core plan starts at 215 dollars a month, billed annually, and includes the full library of over 350 tests. The Plus plan starts at 520 dollars a month, billed annually, and adds AI interviews, job simulations, custom tests, coding challenges, identity verification and integrations with ATSs and via API. A premium test, a video question or an identity check costs 1 credit per candidate.
 
-TestGorilla vende anche un secondo prodotto, Gorilla Sourcing, un database di candidati che descrive come oltre 900 milioni di profili, con prezzi per postazione distinti da quelli della libreria. Per i candidati conta solo la libreria: è quella che incontrano quando ricevono un invito.
+TestGorilla also sells a second product, Gorilla Sourcing, a candidate database it describes as over 900 million profiles, with per-seat prices distinct from the library's. For candidates only the library matters: it is what they meet when they receive an invitation.
 
-Il piano gratuito rende TestGorilla l'unico dei tre che un piccolo datore di lavoro, o una startup, può provare senza parlare con un commerciale. Il rovescio della medaglia è che la libreria è ampia ma meno profonda: un test di 10 minuti su un singolo argomento non misura quanto un Verify G+ o un OPQ, e la qualità varia da test a test più che in un catalogo curato da un editore storico.
+The free plan makes TestGorilla the only one of the three that a small employer, or a startup, can try without talking to a salesperson. The other side of the coin is that the library is broad but less deep: a 10-minute test on a single topic does not measure as much as a Verify G+ or an OPQ, and quality varies from test to test more than in a catalogue curated by a historic publisher.
 
-![I prezzi di TestGorilla: piano gratuito a zero dollari, Core da 215 dollari al mese, Plus da 520 dollari al mese; SHL e Aon non pubblicano prezzi](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-09-pricing.svg align="center")
+![TestGorilla prices: free plan at zero dollars, Core from 215 dollars a month, Plus from 520 dollars a month; SHL and Aon publish no prices](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-09-pricing.svg)
 
-## Il confronto diretto
+## The direct comparison
 
-|  | SHL | Aon (cut-e) | TestGorilla |
+| | SHL | Aon (cut-e) | TestGorilla |
 | --- | --- | --- | --- |
-| Cosa misura | Abilità generale, personalità, motivazione, giudizio situazionale | Moduli di abilità brevi, personalità, sfide logiche | Oltre 350 test: cognitivo, personalità, competenze, coding, IA |
-| Formato tipico | Verify G+: 30 domande in 36 minuti; OPQ32r: 104 blocchi, senza limite di tempo | Moduli da 5 a 15 minuti, scelti dal datore di lavoro | Fino a 5 test per valutazione, circa 10 minuti ciascuno |
-| Punteggio | Percentili, test adattivo | Percentili, punteggio formula con penalità per gli errori | Punteggio per test, crediti per candidato |
-| Prezzo pubblicato | No, listino per referto dopo registrazione | No, preventivo su richiesta | Sì, da 0 a 520 dollari al mese |
-| Chi lo usa | Grandi datori di lavoro, banche, pubblica amministrazione | Banche d'investimento, grandi aziende | PMI, startup, team che assumono in volume |
+| What it measures | General ability, personality, motivation, situational judgement | Short ability modules, personality, logic challenges | Over 350 tests: cognitive, personality, skills, coding, AI |
+| Typical format | Verify G+: 30 questions in 36 minutes; OPQ32r: 104 blocks, no time limit | Modules of 5 to 15 minutes, chosen by the employer | Up to 5 tests per assessment, about 10 minutes each |
+| Scoring | Percentiles, adaptive test | Percentiles, formula score with penalty for errors | Score per test, credits per candidate |
+| Published price | No, price list per report after registration | No, quote on request | Yes, from 0 to 520 dollars a month |
+| Who uses it | Large employers, banks, public sector | Investment banks, large companies | SMEs, startups, teams hiring in volume |
 
-La scelta dipende da ciò che il datore di lavoro sta comprando. SHL è la scelta di chi vuole uno strumento validato e difendibile, e accetta di pagare un prezzo opaco e di far sostenere ai candidati una sessione lunga. Aon è la scelta di chi assume in volume per ruoli simili e vuole una batteria corta e modulare, con un punteggio che penalizza chi tira a indovinare. TestGorilla è la scelta di chi vuole iniziare subito, con un prezzo noto e una libreria ampia, accettando una profondità minore per singolo test.
+The choice depends on what the employer is buying. SHL is the choice of those who want a validated and defensible tool, and accept paying an opaque price and putting candidates through a long session. Aon is the choice of those who hire in volume for similar roles and want a short, modular battery, with a score that penalises guessing. TestGorilla is the choice of those who want to start immediately, with a known price and a broad library, accepting less depth per single test.
 
-Per i candidati la differenza pratica è il tempo. Una batteria SHL completa, con Verify G+ e OPQ, supera facilmente l'ora. Una batteria Aon è una serie di sprint da pochi minuti ciascuno. Una valutazione TestGorilla è una sequenza di test brevi che si possono affrontare uno alla volta. Sapere quale dei tre si sta per sostenere cambia completamente la preparazione.
+For candidates the practical difference is time. A full SHL battery, with Verify G+ and OPQ, easily exceeds an hour. An Aon battery is a series of sprints of a few minutes each. A TestGorilla assessment is a sequence of short tests that can be taken one at a time. Knowing which of the three you are about to take completely changes the preparation.
 
-## Cosa significa per i candidati
+## What it means for candidates
 
-**Con SHL, allenate il ritmo, non solo i contenuti.** Con 30 domande in 36 minuti avete circa 72 secondi a domanda. Esercitarsi con il cronometro conta più di ripassare la teoria, e nelle domande con due tabelle conviene leggere prima la domanda e poi cercare i dati.
+**With SHL, train pace, not just content.** With 30 questions in 36 minutes you have about 72 seconds per question. Practising with a stopwatch counts more than revising theory, and in questions with two tables it pays to read the question first and then look for the data.
 
-**Con l'OPQ, rispondete con sincerità.** Non ci sono risposte giuste o sbagliate, e il questionario è costruito per individuare le risposte incoerenti. Cercare di indovinare il profilo ideale produce un profilo incoerente, che è peggio di un profilo onesto.
+**With the OPQ, answer honestly.** There are no right or wrong answers, and the questionnaire is built to spot inconsistent answers. Trying to guess the ideal profile produces an inconsistent profile, which is worse than an honest one.
 
-**Con Aon, non tirate a indovinare.** Il punteggio formula significa che una risposta errata costa più di una risposta in bianco. Se non sapete la risposta e il tempo stringe, saltare è meglio che tirare a caso. E dato che non riuscirete a finire, concentratevi sulle domande che sapete risolvere in fretta.
+**With Aon, do not guess.** The formula score means a wrong answer costs more than a blank one. If you do not know the answer and time is short, skipping is better than guessing at random. And since you will not manage to finish, focus on the questions you can solve quickly.
 
-**Con TestGorilla, leggete le istruzioni di ogni test.** Ogni test ha il suo formato e il suo tempo, e passare da un test cognitivo a uno di personalità a uno di competenze richiede di resettare le aspettative ogni volta. I test sono brevi: dieci minuti di distrazione costano quanto un test intero.
+**With TestGorilla, read the instructions of each test.** Each test has its own format and its own time, and moving from a cognitive test to a personality test to a skills test requires resetting expectations each time. The tests are short: ten minutes of distraction costs as much as a whole test.
 
-**Chiedete sempre quali test vi aspettano.** L'invito di solito li nomina. Sapere se vi aspetta un Verify G+, un modulo scales o una batteria TestGorilla vi dice quanto tempo serve, che cosa allenare e se il punteggio penalizza gli errori.
+**Always ask which tests await you.** The invitation usually names them. Knowing whether a Verify G+, a scales module or a TestGorilla battery awaits you tells you how much time you need, what to train and whether the score penalises errors.
 
-## Fonti
+## Sources
 
-- Schede di SHL su Verify G+ e OPQ32r, verificate a ottobre e novembre 2026: Verify G+ con 30 domande in 36 minuti, dieci per tipo; OPQ32r con 104 blocchi di tre affermazioni, 32 scale, circa 15-25 minuti; Verify Interactive G+ con fino a 24 item in 36 minuti.
-- Pagine di SHL, tramite le guide di preparazione: oltre 10.000 aziende e circa 45 milioni di valutazioni l'anno.
-- Confronto dei fornitori, agosto e settembre 2026: SHL mostra un listino per referto solo dopo la registrazione; Aon non pubblica prezzi in nessun punto.
-- Guide di preparazione su Aon (cut-e), verificate nell'autunno 2026: cut-e fondata ad Amburgo nel 2002, acquisita da Aon nel maggio 2017; piattaforma MapTQ; moduli scales da 5 a 15 minuti; punteggio formula con penalità per gli errori; risultati in percentili; datori di lavoro tra cui Deutsche Bank, BNP Paribas, Nomura e UBS.
-- Pagina dei prezzi di TestGorilla, verificata il 9 novembre 2026: piano gratuito con 10 crediti al mese; Core da 215 dollari al mese; Plus da 520 dollari al mese; oltre 350 test; fino a 5 test per valutazione; G2 con 4,5 su 5 e oltre 1.400 recensioni.
+- SHL factsheets on Verify G+ and OPQ32r, checked in October and November 2026: Verify G+ with 30 questions in 36 minutes, ten per type; OPQ32r with 104 blocks of three statements, 32 scales, about 15-25 minutes; Verify Interactive G+ with up to 24 items in 36 minutes.
+- SHL pages, via the preparation guides: over 10,000 companies and around 45 million assessments a year.
+- Vendor comparison, August and September 2026: SHL shows a price list per report only after registration; Aon publishes no prices anywhere.
+- Preparation guides on Aon (cut-e), checked in autumn 2026: cut-e founded in Hamburg in 2002, acquired by Aon in May 2017; MapTQ platform; scales modules of 5 to 15 minutes; formula score with penalty for errors; results in percentiles; employers including Deutsche Bank, BNP Paribas, Nomura and UBS.
+- TestGorilla pricing page, checked 9 November 2026: free plan with 10 credits a month; Core from 215 dollars a month; Plus from 520 dollars a month; over 350 tests; up to 5 tests per assessment; G2 with 4.5 out of 5 and over 1,400 reviews.
