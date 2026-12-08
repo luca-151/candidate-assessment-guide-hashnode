@@ -1,133 +1,133 @@
 ---
-title: "Adeguamenti ragionevoli: come chiederli, fornitore per fornitore"
+title: "Reasonable adjustments: how to ask, provider by provider"
 datePublished: 2026-12-03T08:39:10.456Z
 cuid: cmx7aznur000302p1gtbygq9i
-slug: adeguamenti-ragionevoli-come-chiederli-fornitore-per-fornitore
+slug: reasonable-adjustments-how-to-ask-provider-by-provider
 cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/46718a9e-ac59-40c1-82b9-388bc40c0716.jpg
 
 ---
 
-# Adeguamenti ragionevoli: come chiederli, fornitore per fornitore
+# Reasonable adjustments: how to ask, provider by provider
 
-*Ultimo controllo: 3 dicembre 2026 · 9 min di lettura*
+*Last checked: 3 December 2026 · 9 min read*
 
-> **Come trattiamo questo tema.** Questo è un articolo della serie Category Spotlights. Ogni dato viene da una fonte pubblica nominata: le pagine ufficiali dei fornitori di assessment, le guide dei datori di lavoro e le statistiche del governo britannico. Dove le fonti non concordano, il testo lo dice. Non attribuiamo a nessuno parole che non ha pubblicato.
+> **How we cover this topic.** This is an article in the Category Spotlights series. Every fact comes from a named public source: the assessment providers' official pages, employer guides and UK government statistics. Where sources disagree, the text says so. We do not attribute to anyone words they have not published.
 
-## Il primo ostacolo è spesso la prova stessa
+## The first obstacle is often the test itself
 
-Nel Regno Unito, tra aprile e giugno 2026, il tasso di occupazione delle persone con disabilità era del 53%, contro l'82,4% delle persone senza disabilità: un divario di 29,4 punti percentuali, secondo le statistiche del Department for Work and Pensions pubblicate il 4 novembre 2026. Nello stesso periodo, 5,6 milioni di persone con disabilità erano occupate. Il divario si è ridotto di soli 0,3 punti rispetto a un anno prima, una variazione che il DWP stesso definisce non statisticamente significativa.
+In the UK, between April and June 2026, the employment rate for disabled people was 53%, against 82.4% for people without a disability: a gap of 29.4 percentage points, according to Department for Work and Pensions statistics published on 4 November 2026. In the same period, 5.6 million disabled people were in work. The gap narrowed by only 0.3 points on a year earlier, a change the DWP itself calls not statistically significant.
 
-Gli adeguamenti ragionevoli sono uno dei pochi strumenti che il candidato controlla direttamente, eppure restano difficili da ottenere. Il Business Disability Forum, citato da E.ON nel 2026, rileva che solo un dipendente con disabilità su dieci trova facile ottenere gli adeguamenti di cui ha bisogno sul lavoro, e che uno su otto attende più di un anno.
+Reasonable adjustments are one of the few tools the candidate controls directly, yet they remain hard to obtain. The Business Disability Forum, cited by E.ON in 2026, finds that only one in ten disabled employees finds it easy to get the adjustments they need at work, and that one in eight waits more than a year.
 
-Nel percorso di assunzione, il primo ostacolo è spesso la prova online: un test a tempo, un video colloquio registrato, un gioco di valutazione. Ogni fornitore ha una procedura diversa per chiedere un adeguamento, e quasi tutti condividono una regola: la richiesta va fatta prima di iniziare la prova. Dopo, nella maggior parte dei casi, non si può più tornare indietro.
+In the hiring process, the first obstacle is often the online test: a timed test, a recorded video interview, an assessment game. Every provider has a different procedure for asking for an adjustment, and almost all share one rule: the request must be made before starting the test. After that, in most cases, there is no going back.
 
-Questo articolo spiega, fornitore per fornitore, a chi scrivere, quando farlo e cosa chiedere.
+This article explains, provider by provider, who to write to, when to do it and what to ask for.
 
-![Il divario di occupazione per disabilità nel Regno Unito, aprile-giugno 2026: 53% contro 82,4%, divario di 29,4 punti; solo 1 dipendente con disabilità su 10 trova facile ottenere gli adeguamenti](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-16-gap.svg align="center")
+![The UK disability employment gap, April-June 2026: 53% against 82.4%, a gap of 29.4 points; only 1 disabled employee in 10 finds it easy to get adjustments](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-16-gap.svg)
 
-## La regola d'oro: prima di iniziare, mai dopo
+## The golden rule: before you start, never after
 
-La regola che conta più di tutte vale per quasi ogni fornitore: gli adeguamenti si chiedono prima di cominciare la valutazione, non durante e non dopo.
+The rule that matters most of all applies to almost every provider: adjustments are requested before starting the assessment, not during and not after.
 
-Arctic Shores lo scrive in chiaro nel suo centro assistenza: una volta che si è scelto di iniziare la valutazione, gli adeguamenti ragionevoli non possono essere applicati retroattivamente. Lo stesso vale per la piattaforma di HireVue e per gli inviti di molti datori di lavoro. SHL aggiunge un avvertimento pratico: aspettare fino al giorno della valutazione può limitare gli adeguamenti disponibili.
+Arctic Shores states it plainly in its help centre: once you have chosen to start the assessment, reasonable adjustments cannot be applied retrospectively. The same applies to the HireVue platform and to invitations from many employers. SHL adds a practical warning: waiting until the day of the assessment can limit the adjustments available.
 
-In pratica, questo significa due cose. Primo: leggete l'email di invito per intero prima di cliccare su qualsiasi collegamento alla prova, perché è lì che il fornitore spiega come chiedere l'adeguamento. Secondo: se l'invito non dice nulla, scrivete al recruiter o all'indirizzo di supporto indicato nell'invito prima di aprire la valutazione. Un'email di poche righe, inviata il giorno stesso in cui arriva l'invito, è quasi sempre sufficiente a far partire la procedura.
+In practice, this means two things. First: read the invitation email in full before clicking any link to the test, because that is where the provider explains how to ask for an adjustment. Second: if the invitation says nothing, write to the recruiter or the support address given in the invitation before opening the assessment. An email of a few lines, sent the same day the invitation arrives, is almost always enough to start the procedure.
 
-## Arctic Shores: due strade, entrambe prima dell'inizio
+## Arctic Shores: two routes, both before you start
 
-Arctic Shores pubblica una pagina di aiuto dedicata a questa domanda: "How do I request a reasonable adjustment?" La risposta dipende dall'azienda e dal ruolo per cui ci si è candidati, e l'email di invito spiega quale strada seguire.
+Arctic Shores publishes a dedicated help page for this question: "How do I request a reasonable adjustment?" The answer depends on the company and role you have applied for, and the invitation email explains which route to follow.
 
-Alcune aziende chiedono di contattarle direttamente: in quel caso si scrive all'indirizzo di supporto indicato nell'invito, prima di iniziare, e il datore di lavoro esamina la richiesta, applica l'adeguamento e conferma quando è pronto. Altre aziende offrono l'autodichiarazione dentro la piattaforma: prima di iniziare la valutazione, viene presentato un elenco di adeguamenti disponibili e si selezionano quelli necessari spuntando le caselle. Una volta fatte le scelte, gli adeguamenti vengono applicati automaticamente.
+Some companies ask you to contact them directly: in that case you write to the support address given in the invitation, before starting, and the employer reviews the request, applies the adjustment and confirms when it is ready. Other companies offer self-declaration inside the platform: before starting the assessment, you are shown a list of available adjustments and you select the ones you need by ticking the boxes. Once the choices are made, the adjustments are applied automatically.
 
-Se non si ha bisogno di alcun adeguamento, bisogna spuntare la casella "I do not need an adjustment". Attenzione: una volta spuntata e avviata la valutazione, non si può tornare indietro. Chi non è sicuro di aver bisogno di un adeguamento, o non trova nell'elenco quello adatto alla propria condizione, può contattare il datore di lavoro per discuterne, come scrive la stessa Arctic Shores.
+If you do not need any adjustment, you must tick the box "I do not need an adjustment". Careful: once it is ticked and the assessment has started, you cannot go back. Anyone who is not sure whether they need an adjustment, or cannot find the right one for their condition in the list, can contact the employer to discuss it, as Arctic Shores itself writes.
 
-La valutazione prevede anche un breve percorso di introduzione con un compito di prova, e alla fine si riceve un rapporto di feedback via email. Gli adeguamenti disponibili si basano, secondo l'azienda, su ricerca scientifica e buone pratiche.
+The assessment also includes a short introduction route with a practice task, and at the end you receive a feedback report by email. The available adjustments are based, according to the company, on scientific research and good practice.
 
-## HireVue: il collegamento è nella prima pagina del colloquio
+## HireVue: the link is on the interview's first page
 
-Per i video colloqui HireVue, la procedura è pubblicata nel centro assistenza candidati di HireVue, nella pagina "ADA Compliance and Steps".
+For HireVue video interviews, the procedure is published in HireVue's candidate help centre, on the "ADA Compliance and Steps" page.
 
-I passaggi sono questi: si clicca sul collegamento per iniziare il colloquio nell'email di invito; nella prima pagina del colloquio si clicca su "Click here to request accommodations"; nel riquadro delle domande a tempo si clicca su "Request Additional Time"; poi si prosegue con il colloquio. La richiesta fatta così riguarda tempo aggiuntivo nelle domande a tempo.
+The steps are these: click the link to start the interview in the invitation email; on the interview's first page click "Click here to request accommodations"; in the timed questions box click "Request Additional Time"; then continue with the interview. A request made this way covers additional time on timed questions.
 
-Per ogni altra richiesta di adeguamento, HireVue rimanda al datore di lavoro: bisogna contattare direttamente l'azienda per cui ci si è candidati. Lo stesso principio vale per domande sullo stato della candidatura, sulla scadenza o sui controlli: sono informazioni che solo l'azienda può dare.
+For any other adjustment request, HireVue refers you to the employer: you must contact directly the company you applied to. The same principle applies to questions about application status, deadlines or checks: that is information only the company can give.
 
-C'è un secondo canale che i candidati neurodivergenti dovrebbero conoscere. Le FAQ per i candidati di HireVue dicono che si può chiedere al recruiter di ricevere le domande del colloquio in anticipo, per avere più tempo per preparare le risposte. È una richiesta che la stessa HireVue descrive come normale, e va fatta al recruiter, non all'assistenza di HireVue.
+There is a second channel neurodivergent candidates should know about. HireVue's candidate FAQs say you can ask the recruiter to receive the interview questions in advance, to have more time to prepare answers. It is a request HireVue itself describes as normal, and it goes to the recruiter, not to HireVue support.
 
-Anche i datori di lavoro confermano la procedura: AIG, per esempio, scrive nella sua pagina per studenti e laureati che i candidati che cercano adeguamenti ragionevoli possono farne richiesta direttamente in HireVue, e che per il resto del processo si può scrivere a [CandidateCare@aig.com](mailto:CandidateCare@aig.com).
+Employers confirm the procedure too: AIG, for example, writes on its students and graduates page that candidates seeking reasonable adjustments can request them directly in HireVue, and that for the rest of the process you can write to CandidateCare@aig.com.
 
-## SHL: dite al recruiter il prima possibile
+## SHL: tell the recruiter as soon as possible
 
-SHL ha la pagina più dettagliata dei quattro fornitori. Nella sua pagina "Accessibility Support", SHL scrive che la maggioranza delle sue valutazioni può essere adattata, e raccomanda di informare l'organizzazione che seleziona il prima possibile nel processo di candidatura.
+SHL has the most detailed page of the four providers. On its "Accessibility Support" page, SHL writes that most of its assessments can be adapted, and recommends informing the hiring organisation as early as possible in the application process.
 
-Gli esempi di adeguamenti possibili elencati da SHL sono: supporto per screen reader sui test online, tempo aggiuntivo nei test a tempo, modifiche alla presentazione del test, test in caratteri grandi su schermo o su carta, e trascrizioni testuali delle sezioni vocali nei test video o con avatar. La pagina del TalentCentral di SHL aggiunge il supporto per JAWS per Windows e NVDA, la scelta tra diverse opzioni di contrasto, e gli adeguamenti per dislessia o disabilità visiva.
+Examples of possible adjustments listed by SHL are: screen reader support on online tests, additional time on timed tests, changes to the test's presentation, large-print tests on screen or on paper, and text transcripts of the spoken sections in video or avatar tests. SHL's TalentCentral page adds support for JAWS for Windows and NVDA, a choice between different contrast options, and adjustments for dyslexia or visual disability.
 
-Se non si sa quale supporto chiedere, SHL rimanda a [ClearTalents.com](http://ClearTalents.com), un sito gratuito con un questionario accessibile che aiuta a definire le proprie esigenze di supporto, anche per telefono, carta e penna, computer o spostamenti. In alternativa si può compilare un modulo online sul sito di assistenza candidati di SHL, e il Candidate Support Team può aiutare.
+If you do not know which support to ask for, SHL points to ClearTalents.com, a free site with an accessible questionnaire that helps you define your support needs, also by phone, pen and paper, computer or travel. Alternatively you can fill in an online form on SHL's candidate support site, and the Candidate Support Team can help.
 
-Un punto va detto con chiarezza, perché SHL lo scrive esplicitamente: la decisione finale su cosa sia un adeguamento ragionevole spetta all'organizzazione che seleziona, non al fornitore. SHL consiglia i selezionatori, ma è il datore di lavoro a decidere. Per questo SHL promuove un processo guidato dal candidato: il candidato è la persona che conosce meglio il modo giusto di gestire la propria condizione, e le linee guida di SHL sull'Equality Act 2010 dicono di chiedere per prima cosa al candidato quale adeguamento ritiene ragionevole.
+One point must be stated clearly, because SHL writes it explicitly: the final decision on what counts as a reasonable adjustment belongs to the hiring organisation, not the provider. SHL advises recruiters, but the employer decides. That is why SHL promotes a candidate-led process: the candidate is the person who knows best the right way to manage their condition, and SHL's Equality Act 2010 guidelines say to ask the candidate first which adjustment they consider reasonable.
 
-## Cappfinity: si contatta il team di selezione dell'azienda
+## Cappfinity: you contact the company's selection team
 
-Cappfinity non offre un modulo di autodichiarazione dentro la piattaforma. Il suo centro assistenza risponde così alla domanda su chi contattare per adeguamenti al formato della valutazione: se si è neurodivergenti o si ha una disabilità per cui serve un adeguamento, bisogna contattare il team di selezione dell'organizzazione per cui ci si è candidati. Sarà quel team a discutere le esigenze in relazione alla valutazione.
+Cappfinity does not offer a self-declaration form inside the platform. Its help centre answers the question of who to contact for adjustments to the assessment format like this: if you are neurodivergent or have a disability for which you need an adjustment, you must contact the selection team of the organisation you applied to. That team will discuss your needs in relation to the assessment.
 
-La piattaforma Cappfinity è costruita tenendo conto degli standard WCAG, lo standard online per l'accessibilità dei siti web, ed è compatibile con gli screen reader. Permette di aumentare o diminuire la dimensione del carattere. Le guide dei datori di lavoro lo confermano: la guida di Clyde & Co sul supporto e l'accessibilità, per esempio, descrive la piattaforma Cappfinity come compatibile con screen reader e con caratteri regolabili, e spiega che per gli stagisti è possibile creare un Tailored Adjustment Plan con un membro del team Early Careers.
+The Cappfinity platform is built with WCAG standards in mind, the online standard for website accessibility, and is compatible with screen readers. It allows you to increase or decrease the font size. Employer guides confirm this: Clyde & Co's support and accessibility guide, for example, describes the Cappfinity platform as screen-reader compatible with adjustable fonts, and explains that for interns a Tailored Adjustment Plan can be created with a member of the Early Careers team.
 
-L'accessibilità è diventata anche un criterio di qualità riconosciuto nel settore: Sky e Cappfinity hanno vinto il premio Best Assessment and Selection Process agli ISE Awards 2025, e l'Institute of Student Employers racconta che l'accessibilità è stata costruita nelle valutazioni fin dall'inizio, con progetti adatti ai candidati neurodivergenti e adeguamenti ragionevoli o valutazioni alternative disponibili a ogni fase.
+Accessibility has also become a recognised quality criterion in the sector: Sky and Cappfinity won the Best Assessment and Selection Process award at the ISE Awards 2025, and the Institute of Student Employers reports that accessibility was built into the assessments from the start, with projects suited to neurodivergent candidates and reasonable adjustments or alternative assessments available at every stage.
 
-![A chi chiedere, fornitore per fornitore: la richiesta va fatta prima di iniziare](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-16-routes.svg align="center")
+![Who to ask, provider by provider: the request must be made before starting](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-16-routes.svg)
 
-## Cosa chiedere: una lista concreta
+## What to ask for: a concrete list
 
-La richiesta funziona meglio quando è specifica. Queste sono le richieste più comuni, tutte citate nelle pagine dei fornitori:
+The request works best when it is specific. These are the most common requests, all cited on the providers' pages:
 
-**Tempo aggiuntivo.** La richiesta più frequente in assoluto. Vale per i test a tempo di SHL, per le domande a tempo di HireVue e per le valutazioni Cappfinity, dove le guide dei candidati citano il tempo extra tra gli adeguamenti elencati.
+**Additional time.** The most frequent request of all. It applies to SHL's timed tests, to HireVue's timed questions and to Cappfinity assessments, where candidate guides cite extra time among the listed adjustments.
 
-**Le domande in anticipo.** Per i video colloqui HireVue, chiedere al recruiter le domande in anticipo è una richiesta prevista e documentata. Per SHL, ricevere un esempio del formato delle domande in anticipo è tra gli adeguamenti elencati.
+**The questions in advance.** For HireVue video interviews, asking the recruiter for the questions in advance is an expected and documented request. For SHL, receiving a sample of the question format in advance is among the listed adjustments.
 
-**Un formato alternativo.** Se il video colloquio registrato non è praticabile, si può chiedere un colloquio telefonico o dal vivo. È una richiesta di formato equivalente, non un'obiezione alla tecnologia, e va fatta al datore di lavoro.
+**An alternative format.** If the recorded video interview is not workable, you can ask for a phone or in-person interview. It is a request for an equivalent format, not an objection to the technology, and it goes to the employer.
 
-**Supporto per screen reader e presentazione.** Caratteri più grandi, contrasto diverso, trascrizione delle parti vocali, compatibilità con JAWS o NVDA. SHL elenca tutte queste opzioni; Cappfinity supporta screen reader e caratteri regolabili.
+**Screen reader and presentation support.** Larger fonts, different contrast, transcripts of spoken parts, compatibility with JAWS or NVDA. SHL lists all these options; Cappfinity supports screen readers and adjustable fonts.
 
-**Pause e tempi di recupero.** Nei centri di valutazione, che durano ore, chiedere pause programmate o un orario di inizio diverso è una richiesta ragionevole, e va discussa prima del giorno della prova.
+**Breaks and recovery time.** In assessment centres, which last hours, asking for scheduled breaks or a different start time is a reasonable request, to be discussed before the day of the test.
 
-**Un ambiente diverso.** Per le prove in sede, chiedere una stanza tranquilla, illuminazione diversa o l'uso di tecnologie assistive proprie, come overlay colorati o un assistente personale. Le linee guida SHL dicono che il supporto o l'attrezzatura che il candidato ha già in uso viene preso in considerazione nella discussione.
+**A different environment.** For in-person tests, asking for a quiet room, different lighting or the use of your own assistive technology, such as coloured overlays or a personal assistant. SHL's guidelines say that support or equipment the candidate already uses is taken into account in the discussion.
 
-## Il diritto, in due righe
+## The law, in two lines
 
-Nel Regno Unito, l'Equality Act 2010 impone ai datori di lavoro di apportare adeguamenti ragionevoli per i candidati e i dipendenti con disabilità, e la disabilità è una caratteristica protetta dalla legge. Negli Stati Uniti, l'Americans with Disabilities Act impone un dovere analogo. In entrambi i casi, la legge non definisce in modo rigido cosa sia ragionevole: dipende dalle circostanze, e il datore di lavoro deve valutare la richiesta caso per caso.
+In the UK, the Equality Act 2010 requires employers to make reasonable adjustments for candidates and employees with disabilities, and disability is a characteristic protected by law. In the United States, the Americans with Disabilities Act imposes a similar duty. In both cases, the law does not rigidly define what is reasonable: it depends on the circumstances, and the employer must assess the request case by case.
 
-Quello che la legge non fa è chiedere l'adeguamento al posto vostro. La divulgazione della propria condizione è una scelta personale, ma senza di essa il datore di lavoro non può sapere che serve un adeguamento. SHL lo formula così: se vi sentite a vostro agio, informatene l'organizzazione il prima possibile. Non serve allegare documentazione medica alla prima email: basta descrivere cosa vi serve e perché. Se il datore di lavoro chiede prove a supporto, le chiederà lui, e solo allora.
+What the law does not do is ask for the adjustment in your place. Disclosing your condition is a personal choice, but without it the employer cannot know an adjustment is needed. SHL puts it this way: if you feel comfortable, inform the organisation as soon as possible. There is no need to attach medical documentation to the first email: just describe what you need and why. If the employer asks for supporting evidence, it will ask, and only then.
 
-## Se l'invito non dice nulla
+## If the invitation says nothing
 
-Succede spesso: l'email di invito arriva, e non contiene alcuna parola su adeguamenti, accessibilità o supporto. In quel caso la procedura è la stessa in tutti e quattro i casi:
+It happens often: the invitation email arrives, and it contains no word about adjustments, accessibility or support. In that case the procedure is the same in all four cases:
 
-1. Non aprite la valutazione. L'apertura può bloccare la possibilità di aggiungere adeguamenti in seguito, in particolare con Arctic Shores.
-2. Rispondete all'email di invito, o scrivete al recruiter nominato nell'annuncio, descrivendo in due o tre righe cosa vi serve.
-3. Chiedete conferma scritta che l'adeguamento è stato applicato, prima di iniziare.
-4. Conservate l'email. Se l'adeguamento non arriva, avete una traccia scritta della richiesta e della data.
+1. Do not open the assessment. Opening it can block the possibility of adding adjustments later, in particular with Arctic Shores.
+2. Reply to the invitation email, or write to the recruiter named in the advert, describing in two or three lines what you need.
+3. Ask for written confirmation that the adjustment has been applied, before starting.
+4. Keep the email. If the adjustment does not arrive, you have a written record of the request and the date.
 
-E se la richiesta viene rifiutata o ignorata, ricordate che il rifiuto deve essere motivato: un datore di lavoro può dire che un adeguamento specifico non è ragionevole in quelle circostanze, ma non può ignorare la richiesta. In quel caso, vale la pena chiedere per iscritto il motivo e proporre un'alternativa: spesso è il formato specifico a non essere possibile, non l'adeguamento in sé.
+And if the request is refused or ignored, remember that a refusal must be explained: an employer can say that a specific adjustment is not reasonable in those circumstances, but it cannot ignore the request. In that case, it is worth asking in writing for the reason and proposing an alternative: often it is the specific format that is not possible, not the adjustment itself.
 
-## Cosa significa per i candidati
+## What it means for candidates
 
-**Chiedete prima di cliccare.** La regola che decide tutto è il momento della richiesta. Leggete l'invito per intero, trovate il canale giusto, e scrivete prima di aprire la prova.
+**Ask before you click.** The rule that decides everything is the timing of the request. Read the invitation in full, find the right channel, and write before opening the test.
 
-**Chiedete al datore di lavoro, non al fornitore.** In tre casi su quattro, è l'azienda che decide e applica l'adeguamento. Il fornitore fornisce lo strumento e la guida; il recruiter è la persona che può cambiare la vostra prova.
+**Ask the employer, not the provider.** In three cases out of four, it is the company that decides and applies the adjustment. The provider supplies the tool and the guidance; the recruiter is the person who can change your test.
 
-**Siate specifici.** "Ho bisogno di più tempo" funziona meglio di "ho bisogno di un adeguamento". Dite cosa vi serve e perché: il tempo extra, le domande in anticipo, i caratteri grandi, lo screen reader.
+**Be specific.** "I need more time" works better than "I need an adjustment". Say what you need and why: extra time, the questions in advance, large print, a screen reader.
 
-**Non aspettate il giorno della prova.** SHL lo dice esplicitamente, Arctic Shores lo rende una regola tecnica: aspettare riduce le opzioni. Il giorno in cui arriva l'invito è il giorno giusto per scrivere.
+**Do not wait until the day of the test.** SHL says it explicitly, Arctic Shores makes it a technical rule: waiting reduces your options. The day the invitation arrives is the right day to write.
 
-## Fonti
+## Sources
 
-- Department for Work and Pensions, "The employment of disabled people 2026", pubblicato il 4 novembre 2026, dati aprile-giugno 2026: tasso di occupazione 53% contro 82,4%, divario 29,4 punti, 5,6 milioni di persone con disabilità occupate.
-- Business Disability Forum, tramite E.ON, 2026: solo un dipendente con disabilità su dieci trova facile ottenere gli adeguamenti; uno su otto attende più di un anno.
-- Arctic Shores, centro assistenza, "How do I request a reasonable adjustment?" e "What does the assessment involve?", verificate a dicembre 2026: due strade per la richiesta, nessuna applicazione retroattiva.
-- HireVue, centro assistenza candidati, "ADA Compliance and Steps", verificata a dicembre 2026: collegamento per gli adeguamenti nella prima pagina, tempo aggiuntivo nelle domande a tempo, altre richieste al datore di lavoro.
-- HireVue, FAQ per i candidati, verificata a dicembre 2026: possibilità di chiedere al recruiter le domande in anticipo.
-- SHL, "Accessibility Support" e "Requesting Accommodations for the Assessment Experience", verificate a dicembre 2026: elenco degli adeguamenti possibili, [ClearTalents.com](http://ClearTalents.com), decisione finale dell'organizzazione che seleziona.
-- SHL, Disability Guidelines FAQ, verificata a dicembre 2026: definizione di disabilità secondo l'Equality Act 2010, processo guidato dal candidato.
-- Cappfinity, centro assistenza, "I require adjustments / accommodations to the format of the assessment; who should I contact?", verificata a dicembre 2026: contattare il team di selezione dell'organizzazione.
-- Institute of Student Employers, 2026: Sky e Cappfinity, premio Best Assessment and Selection Process agli ISE Awards 2025, accessibilità costruita fin dall'inizio.
-- Clyde & Co, "Support and Accessibility Assessment Process", guida verificata a dicembre 2026: piattaforma Cappfinity compatibile con screen reader, Tailored Adjustment Plan per gli stagisti.
-- AIG, pagina Students and Graduates, verificata a dicembre 2026: richiesta di adeguamenti direttamente in HireVue.
+- Department for Work and Pensions, "The employment of disabled people 2026", published 4 November 2026, April-June 2026 data: employment rate 53% against 82.4%, gap 29.4 points, 5.6 million disabled people in work.
+- Business Disability Forum, via E.ON, 2026: only one disabled employee in ten finds it easy to get adjustments; one in eight waits more than a year.
+- Arctic Shores, help centre, "How do I request a reasonable adjustment?" and "What does the assessment involve?", checked December 2026: two routes for the request, no retrospective application.
+- HireVue, candidate help centre, "ADA Compliance and Steps", checked December 2026: adjustment link on the first page, additional time on timed questions, other requests to the employer.
+- HireVue, candidate FAQs, checked December 2026: possibility of asking the recruiter for the questions in advance.
+- SHL, "Accessibility Support" and "Requesting Accommodations for the Assessment Experience", checked December 2026: list of possible adjustments, ClearTalents.com, final decision by the hiring organisation.
+- SHL, Disability Guidelines FAQ, checked December 2026: definition of disability under the Equality Act 2010, candidate-led process.
+- Cappfinity, help centre, "I require adjustments / accommodations to the format of the assessment; who should I contact?", checked December 2026: contact the hiring organisation's selection team.
+- Institute of Student Employers, 2026: Sky and Cappfinity, Best Assessment and Selection Process award at the ISE Awards 2025, accessibility built in from the start.
+- Clyde & Co, "Support and Accessibility Assessment Process", guide checked December 2026: Cappfinity platform screen-reader compatible, Tailored Adjustment Plan for interns.
+- AIG, Students and Graduates page, checked December 2026: adjustment requests directly in HireVue.
