@@ -1,72 +1,72 @@
 ---
-title: "Adam Grant: lo psicologo che ha misurato la generosità sul lavoro"
+title: "Adam Grant: the psychologist who measured generosity at work"
 datePublished: 2026-12-02T08:41:20.773Z
 cuid: cmx5vmlr9000002nqcnlp6lim
-slug: adam-grant-lo-psicologo-che-ha-misurato-la-generosit-sul-lavoro
+slug: adam-grant-the-psychologist-who-measured-generosity-at-work
 cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/1c10d93a-ac96-49a6-b0fd-320e35293166.jpg
 
 ---
 
-# Adam Grant: lo psicologo che ha misurato la generosità sul lavoro
+# Adam Grant: the psychologist who measured generosity at work
 
-*Ultimo controllo: 2 dicembre 2026 · 9 min di lettura*
+*Last checked: 2 December 2026 · 9 min read*
 
-> **Come trattiamo questo tema.** Questo è un profilo della serie Leaders in Hiring. Ogni dato viene da una fonte pubblica nominata: le università, le riviste scientifiche, le interviste pubblicate e la stampa verificabile. Dove le fonti non concordano, il testo lo dice. Non attribuiamo a nessuno parole che non ha pubblicato.
+> **How we cover this topic.** This is a profile in the Leaders in Hiring series. Every fact comes from a named public source: universities, scientific journals, published interviews and verifiable press. Where sources disagree, the text says so. We do not attribute to anyone words they have not published.
 
-## Il professore che spiega il lavoro con gli esperimenti
+## The professor who explains work with experiments
 
-Adam Grant è lo psicologo organizzativo più letto al mondo. Insegna alla Wharton School dell'Università della Pennsylvania, dove a 28 anni è diventato il professore con tenure più giovane della storia della scuola, ed è stato votato dagli studenti come il miglior professore di Wharton per sette anni di fila, dal 2011 al 2017. I suoi cinque libri sono stati tradotti in decine di lingue e i suoi TED talk hanno superato i 30 milioni di visualizzazioni, secondo Thinkers50, che nel 2023 lo ha classificato come il secondo pensatore di management più influente al mondo.
+Adam Grant is the most widely read organisational psychologist in the world. He teaches at the Wharton School of the University of Pennsylvania, where at 28 he became the youngest tenured professor in the school's history, and he was voted by students as Wharton's best professor for seven years in a row, from 2011 to 2017. His five books have been translated into dozens of languages and his TED talks have passed 30 million views, according to Thinkers50, which in 2023 ranked him the second most influential management thinker in the world.
 
-La sua idea centrale è semplice e controintuitiva: il modo in cui le persone trattano gli altri, non il talento da solo, decide chi arriva in alto nelle organizzazioni. E a differenza di molti guru del lavoro, Grant arriva a questa conclusione con esperimenti pubblicati su riviste scientifiche, non con aneddoti.
+His central idea is simple and counterintuitive: the way people treat others, not talent alone, decides who rises in organisations. And unlike many workplace gurus, Grant reaches this conclusion with experiments published in scientific journals, not anecdotes.
 
-Per chi cerca lavoro, il suo lavoro conta per due motivi. Primo: le sue idee su generosità, originalità e potenziale nascosto sono entrate nel linguaggio dei selezionatori e dei manager. Secondo: i suoi studi mostrano che quello che i colloqui misurano di solito, il pedigree e la sicurezza di sé, predice il successo peggio di quanto si creda.
+For jobseekers, his work matters for two reasons. First: his ideas on generosity, originality and hidden potential have entered the language of recruiters and managers. Second: his studies show that what interviews usually measure, pedigree and self-confidence, predicts success worse than people think.
 
-## Da mago a professore in meno di tre anni
+## From magician to professor in under three years
 
-Grant è nato il 13 agosto 1981 a West Bloomfield, nel Michigan, figlio di un avvocato e di un'insegnante. Prima dell'università è stato tuffatore agonistico a livello giovanile e ha lavorato come mago professionista, un passato che cita spesso quando parla di come catturare l'attenzione di un pubblico.
+Grant was born on 13 August 1981 in West Bloomfield, Michigan, the son of a lawyer and a teacher. Before university he was a competitive youth diver and worked as a professional magician, a past he often cites when talking about how to capture an audience's attention.
 
-Si è laureato in psicologia all'Harvard College nel 2003, con lode e con l'ammissione a Phi Beta Kappa, la più antica società d'onore accademica americana. Prima di entrare nel mondo accademico ha lavorato come direttore pubblicitario di Let's Go Publications, la casa editrice di guide di viaggio scritte da studenti.
+He graduated in psychology from Harvard College in 2003, with honours and election to Phi Beta Kappa, the oldest academic honour society in America. Before entering academia he worked as advertising director of Let's Go Publications, the publisher of student-written travel guides.
 
-All'Università del Michigan ha completato il master e il dottorato in psicologia organizzativa in meno di tre anni, nel 2005 e nel 2006. Nel 2007 ha iniziato come assistant professor di comportamento organizzativo alla University of North Carolina at Chapel Hill, e nel 2009 è passato alla Wharton School. Dal 2016 è Saul P. Steinberg Professor of Management e Professor of Psychology. Il suo curriculum, pubblicato dalla Wharton, elenca oltre 80 articoli su riviste scientifiche e riconoscimenti per l'insegnamento in ogni corso tenuto.
+At the University of Michigan he completed his master's and doctorate in organisational psychology in under three years, in 2005 and 2006. In 2007 he started as assistant professor of organisational behaviour at the University of North Carolina at Chapel Hill, and in 2009 he moved to the Wharton School. Since 2016 he has been Saul P. Steinberg Professor of Management and Professor of Psychology. His CV, published by Wharton, lists over 80 articles in scientific journals and teaching awards in every course he has taught.
 
-![La carriera di Adam Grant in sei tappe: dalla nascita nel Michigan nel 1981 al secondo posto nella classifica Thinkers50 del 2023](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-14-timeline.svg align="center")
+![Adam Grant's career in six stages: from his birth in Michigan in 1981 to second place in the Thinkers50 ranking of 2023](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-14-timeline.svg)
 
-## I generosi vincono, ma solo se sanno dire di no
+## The generous win, but only if they know how to say no
 
-Il primo libro di Grant, *Give and Take* (2013), nasce da una domanda: perché alcune persone generose hanno carriere straordinarie e altre vengono sfruttate fino a esaurirsi? La risposta, costruita su studi in ingegneria, medicina e vendite, è che i "giver", le persone che aiutano gli altri senza calcolare il tornaconto immediato, occupano sia il fondo sia la vetta delle classifiche di successo. In mezzo ci sono i "taker", che prendono più di quanto danno, e i "matcher", che tengono il conto.
+Grant's first book, *Give and Take* (2013), starts from a question: why do some generous people have extraordinary careers while others are exploited until they burn out? The answer, built on studies in engineering, medicine and sales, is that "givers", people who help others without calculating the immediate return, occupy both the bottom and the top of the success rankings. In the middle are "takers", who take more than they give, and "matchers", who keep score.
 
-La differenza tra i giver che vincono e quelli che perdono è il confine: i primi aiutano in modo strategico, dicono di no quando serve e chiedono aiuto a loro volta. È un'idea che ha cambiato il modo in cui molte aziende parlano di collaborazione, e che i selezionatori citano quando valutano il lavoro di squadra.
+The difference between givers who win and givers who lose is the boundary: the first help strategically, say no when needed and ask for help in turn. It is an idea that has changed how many companies talk about collaboration, and that recruiters cite when they assess teamwork.
 
-L'esperimento più famoso di Grant è quello del call center universitario, pubblicato nel 2007 su *Organizational Behavior and Human Decision Processes* con cinque coautori. Trentanove operatori telefonavano agli ex studenti per raccogliere donazioni per borse di studio. Un gruppo ha incontrato per cinque minuti uno studente la cui borsa era stata pagata da quelle telefonate. Un mese dopo, quel gruppo passava il 142% di tempo in più al telefono e raccoglieva il 171% di fondi in più: la raccolta settimanale media era salita da circa 186 a circa 503 dollari. Gli altri due gruppi, che avevano solo letto una lettera dello studente o non avevano avuto alcun contatto, non erano cambiati.
+Grant's most famous experiment is the university call centre study, published in 2007 in *Organizational Behavior and Human Decision Processes* with five co-authors. Thirty-nine callers phoned former students to raise donations for scholarships. One group met for five minutes a student whose scholarship those calls had paid for. A month later, that group spent 142% more time on the phone and raised 171% more funds: average weekly fundraising had risen from about $186 to about $503. The other two groups, who had only read a letter from the student or had no contact at all, had not changed.
 
-Lo studio aveva un campione piccolo, 39 persone in un solo call center, e Grant stesso lo presenta come un'illustrazione, non come una legge. Ma l'idea ha retto: vedere l'effetto del proprio lavoro su una persona reale motiva più di qualsiasi bonus.
+The study had a small sample, 39 people in a single call centre, and Grant himself presents it as an illustration, not a law. But the idea has held up: seeing the effect of your own work on a real person motivates more than any bonus.
 
-![Lo studio del call center del 2007: 39 operatori, cinque minuti con un borsista, e un mese dopo il 142% di tempo in più al telefono e il 171% di fondi in più](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-14-callcenter.svg align="center")
+![The 2007 call centre study: 39 callers, five minutes with a scholarship student, and a month later 142% more time on the phone and 171% more funds](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-14-callcenter.svg)
 
-## Ripensare, non solo pensare
+## Rethink, not just think
 
-Con *Originals* (2016) Grant ha smontato un altro luogo comune: gli originali, le persone che cambiano le cose, non sono temerari. Sono prudenti, procrastinano in modo strategico e testano le idee in piccolo prima di rischiare. Con *Think Again* (2021) ha attaccato la rigidità mentale: i leader scivolano in tre ruoli, il predicatore che difende le proprie convinzioni, il procuratore che attacca quelle altrui e il politico che dice quello che il pubblico vuole sentire, mentre dovrebbero pensare come scienziati, cercando attivamente di dimostrare che si sbagliano.
+With *Originals* (2016) Grant dismantled another commonplace: originals, the people who change things, are not daredevils. They are cautious, they procrastinate strategically and they test ideas small before risking. With *Think Again* (2021) he attacked mental rigidity: leaders slide into three roles, the preacher who defends their own convictions, the prosecutor who attacks other people's and the politician who says what the audience wants to hear, while they should think like scientists, actively trying to prove themselves wrong.
 
-Nel 2023, con *Hidden Potential*, ha sostenuto che il potenziale non è un tratto fisso ma una competenza che si costruisce: contano le abilità di carattere, come la perseveranza e la capacità di imparare dagli errori, più del talento di partenza. È la tesi che più interessa chi assume: un candidato senza il curriculum perfetto può essere la scelta migliore, se il processo di selezione sa guardare oltre i titoli.
+In 2023, with *Hidden Potential*, he argued that potential is not a fixed trait but a skill you build: character skills, like perseverance and the ability to learn from mistakes, matter more than starting talent. It is the thesis that most interests hiring managers: a candidate without the perfect CV can be the best choice, if the selection process knows how to look beyond credentials.
 
-Nell'aprile 2021, con un articolo sul *New York Times*, Grant ha dato un nome a uno stato d'animo che milioni di persone provavano durante la pandemia: il *languishing*, la sensazione di stagnazione, né depressi né in forma. L'articolo è diventato uno dei più letti dell'anno del giornale e ha portato la psicologia organizzativa fuori dalle riviste accademiche.
+In April 2021, with an article in the *New York Times*, Grant gave a name to a state of mind millions of people were feeling during the pandemic: *languishing*, the feeling of stagnation, neither depressed nor flourishing. The article became one of the newspaper's most read of the year and brought organisational psychology out of academic journals.
 
-Oltre ai libri, Grant conduce due podcast, *WorkLife*, prodotto da TED, e *ReThinking*, scrive per il *New York Times* e per *The Atlantic*, e nel 2017 ha co-fondato Give and Take, Inc., una società che aiuta le organizzazioni ad applicare i principi del suo primo libro.
+Beyond his books, Grant hosts two podcasts, *WorkLife*, produced by TED, and *ReThinking*, writes for the *New York Times* and *The Atlantic*, and in 2017 co-founded Give and Take, Inc., a company that helps organisations apply the principles of his first book.
 
-## Cosa significa per i candidati
+## What it means for candidates
 
-**La generosità è una competenza, non un difetto.** Nei colloqui e nelle prove di gruppo, aiutare gli altri candidati e condividere informazioni non vi penalizza: è esattamente il comportamento che i selezionatori formati su questa letteratura cercano. Ma serve il confine di Grant: chi dà tutto a tutti senza mai chiedere nulla si esaurisce, e i selezionatori lo vedono.
+**Generosity is a skill, not a flaw.** In interviews and group exercises, helping other candidates and sharing information does not penalise you: it is exactly the behaviour that recruiters trained in this literature look for. But you need Grant's boundary: people who give everything to everyone without ever asking for anything burn out, and recruiters see it.
 
-**Il potenziale nascosto è il vostro argomento migliore.** Se il vostro curriculum non è quello classico, la tesi di *Hidden Potential* è la vostra: mostrate come avete imparato, come avete superato ostacoli, come avete costruito competenze fuori dai percorsi standard. Le storie di apprendimento contano più della lista dei titoli.
+**Hidden potential is your best argument.** If your CV is not the classic one, the thesis of *Hidden Potential* is yours: show how you have learned, how you have overcome obstacles, how you built skills outside standard paths. Stories of learning count more than a list of credentials.
 
-**Ripensare è una qualità da mostrare, non da nascondere.** In un colloquio, ammettere di aver cambiato idea su qualcosa, e spiegare perché, è un segnale di pensiero critico. I selezionatori che conoscono il lavoro di Grant lo leggono come un punto di forza, non come debolezza.
+**Rethinking is a quality to show, not to hide.** In an interview, admitting you changed your mind about something, and explaining why, is a sign of critical thinking. Recruiters who know Grant's work read it as a strength, not a weakness.
 
-**Se vi sentite in stallo, il problema potrebbe essere il lavoro, non voi.** Il *languishing* di Grant è un invito a guardare il contesto: un ruolo senza scopo visibile e senza contatto con chi beneficia del vostro lavoro demotiva chiunque. Quando valutate un'offerta, chiedetevi se vedrete mai l'effetto di quello che fate.
+**If you feel stuck, the problem might be the job, not you.** Grant's *languishing* is an invitation to look at the context: a role with no visible purpose and no contact with the people who benefit from your work demotivates anyone. When you assess an offer, ask yourself whether you will ever see the effect of what you do.
 
-## Fonti
+## Sources
 
-- Wikipedia, voce su Adam Grant, verificata a dicembre 2026: formazione, carriera accademica, libri, podcast.
-- Wharton School, curriculum ufficiale di Adam M. Grant (maggio 2021): titoli, incarichi, pubblicazioni, riconoscimenti per l'insegnamento.
-- Thinkers50, profilo di Adam Grant: secondo pensatore di management più influente al mondo nel 2023, oltre 30 milioni di visualizzazioni dei TED talk.
-- Grant et al., *Organizational Behavior and Human Decision Processes*, 2007: lo studio del call center, 39 operatori, 142% di tempo in più al telefono e 171% di fondi in più.
-- SparkNotes, profilo dell'autore di *Think Again*: miglior professore di Wharton dal 2011 al 2017, co-fondazione di Give and Take, Inc. nel 2017.
+- Wikipedia, entry on Adam Grant, checked December 2026: education, academic career, books, podcasts.
+- Wharton School, official CV of Adam M. Grant (May 2021): titles, roles, publications, teaching awards.
+- Thinkers50, profile of Adam Grant: second most influential management thinker in the world in 2023, over 30 million TED talk views.
+- Grant et al., *Organizational Behavior and Human Decision Processes*, 2007: the call centre study, 39 callers, 142% more time on the phone and 171% more funds.
+- SparkNotes, profile of the author of *Think Again*: best Wharton professor from 2011 to 2017, co-founder of Give and Take, Inc. in 2017.
