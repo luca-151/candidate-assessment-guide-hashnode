@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">PYMETRICS IN NUMERI</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Dodici giochi, nove tratti, un'idea</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">PYMETRICS IN NUMBERS</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Twelve games, nine traits, one idea</text>
 <rect x="70" y="200" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="110" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">12</text>
-<text x="110" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">giochi di neuroscienze,</text>
-<text x="110" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">circa 25 minuti in tutto</text>
+<text x="110" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">neuroscience games,</text>
+<text x="110" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">about 25 minutes in total</text>
 <rect x="610" y="200" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="650" y="290" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">9</text>
-<text x="650" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">aree di soft skill misurate:</text>
-<text x="650" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">impegno, rischio, attenzione</text>
+<text x="650" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">soft skill areas measured:</text>
+<text x="650" y="372" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">engagement, risk, attention</text>
 <rect x="70" y="420" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
-<text x="110" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">56,6 mln $</text>
-<text x="110" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">raccolti in totale prima</text>
-<text x="110" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">dell'acquisizione (Crunchbase)</text>
+<text x="110" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">$56.6 million</text>
+<text x="110" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">raised in total before</text>
+<text x="110" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">the acquisition (Crunchbase)</text>
 <rect x="610" y="420" width="520" height="200" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
-<text x="650" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">1 mln+</text>
-<text x="650" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">candidati valutati entro il 2018,</text>
-<text x="650" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">oltre 60 clienti enterprise</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: Harver, Crunchbase via AlleyWatch, comunicati pymetrics, 2018-2022.</text>
+<text x="650" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39">1m+</text>
+<text x="650" y="560" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">candidates assessed by 2018,</text>
+<text x="650" y="592" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">over 60 enterprise clients</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: Harver, Crunchbase via AlleyWatch, pymetrics press releases, 2018-2022.</text>
 </svg>

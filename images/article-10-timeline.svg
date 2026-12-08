@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">LA CARRIERA IN SEI TAPPE</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Dalla neuroscienza alla stanza dei colloqui</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">A CAREER IN SIX STAGES</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">From neuroscience to the interview room</text>
 <line x1="70" y1="360" x2="1130" y2="360" stroke="#8C2F39" stroke-width="3"/>
 <circle cx="130" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="322" cy="360" r="10" fill="#8C2F39"/>
@@ -10,23 +10,23 @@
 <circle cx="898" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="1090" cy="360" r="10" fill="#8C2F39"/>
 <text x="130" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">1994</text>
-<text x="130" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Laurea, Dartmouth</text>
+<text x="130" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Degree, Dartmouth</text>
 <text x="130" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">College</text>
 <text x="322" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2007</text>
-<text x="322" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Dottorato, Suffolk</text>
+<text x="322" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">PhD, Suffolk</text>
 <text x="322" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">University</text>
 <text x="514" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2012</text>
-<text x="514" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">MBA a Harvard;</text>
-<text x="514" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">co-fonda pymetrics</text>
+<text x="514" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Harvard MBA;</text>
+<text x="514" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">co-founds pymetrics</text>
 <text x="706" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2013</text>
-<text x="706" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Lancio pubblico,</text>
-<text x="706" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">seed da 2,5 milioni $</text>
+<text x="706" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Public launch,</text>
+<text x="706" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">$2.5 million seed</text>
 <text x="898" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2018</text>
-<text x="898" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Serie B da 40 milioni $;</text>
+<text x="898" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Series B of $40 million;</text>
 <text x="898" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">WEF Technology Pioneer</text>
 <text x="1090" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2022</text>
-<text x="1090" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Harver acquisisce</text>
+<text x="1090" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Harver acquires</text>
 <text x="1090" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">pymetrics</text>
-<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Dopo pymetrics: nel 2023 fonda Alethia AI; nel 2024 è Visiting Innovation Scholar al MIT.</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: MIT, Wikipedia, Harver, AlleyWatch, novembre 2026.</text>
+<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">After pymetrics: in 2023 she founds Alethia AI; in 2024 she is Visiting Innovation Scholar at MIT.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: MIT, Wikipedia, Harver, AlleyWatch, November 2026.</text>
 </svg>
