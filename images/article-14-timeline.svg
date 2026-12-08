@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">LA CARRIERA IN SEI TAPPE</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Dalla cattedra di Harvard ai bestseller</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">THE CAREER IN SIX STAGES</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">From the Harvard lectern to bestsellers</text>
 <line x1="70" y1="360" x2="1130" y2="360" stroke="#8C2F39" stroke-width="3"/>
 <circle cx="130" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="322" cy="360" r="10" fill="#8C2F39"/>
@@ -10,23 +10,23 @@
 <circle cx="898" cy="360" r="10" fill="#8C2F39"/>
 <circle cx="1090" cy="360" r="10" fill="#8C2F39"/>
 <text x="130" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">1981</text>
-<text x="130" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Nasce a West</text>
+<text x="130" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Born in West</text>
 <text x="130" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Bloomfield, Michigan</text>
 <text x="322" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2003</text>
-<text x="322" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Laurea, Harvard</text>
+<text x="322" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Degree, Harvard</text>
 <text x="322" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">College</text>
 <text x="514" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2006</text>
-<text x="514" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">PhD in psicologia</text>
-<text x="514" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">organizzativa, Michigan</text>
+<text x="514" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">PhD in organisational</text>
+<text x="514" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">psychology, Michigan</text>
 <text x="706" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2009</text>
-<text x="706" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Arriva a Wharton;</text>
-<text x="706" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">tenure a 28 anni</text>
+<text x="706" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Joins Wharton;</text>
+<text x="706" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">tenure at 28</text>
 <text x="898" y="250" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2013</text>
 <text x="898" y="292" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Give and Take,</text>
-<text x="898" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">il primo bestseller</text>
+<text x="898" y="320" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">the first bestseller</text>
 <text x="1090" y="430" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39" text-anchor="middle">2023</text>
-<text x="1090" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Thinkers50: n. 2</text>
-<text x="1090" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">al mondo</text>
-<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Professore più votato dagli studenti di Wharton per sette anni di fila, 2011-2017.</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: Wikipedia, Wharton School, Thinkers50, novembre 2026.</text>
+<text x="1090" y="472" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A" text-anchor="middle">Thinkers50: No. 2</text>
+<text x="1090" y="500" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C" text-anchor="middle">in the world</text>
+<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Wharton's highest-rated professor by students for seven years in a row, 2011-2017.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: Wikipedia, Wharton School, Thinkers50, November 2026.</text>
 </svg>

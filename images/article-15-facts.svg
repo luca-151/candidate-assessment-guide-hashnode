@@ -1,22 +1,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">BRIGHTSTART IN NUMERI</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Un apprendistato, non un tirocinio</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">BRIGHTSTART IN NUMBERS</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">An apprenticeship, not an internship</text>
 <rect x="70" y="210" width="510" height="180" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="325" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39" text-anchor="middle">104</text>
-<text x="325" y="345" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">punti UCAS minimi</text>
-<text x="325" y="375" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">dai tre migliori A-level</text>
+<text x="325" y="345" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">minimum UCAS points</text>
+<text x="325" y="375" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">from your best three A-levels</text>
 <rect x="620" y="210" width="510" height="180" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
-<text x="875" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39" text-anchor="middle">15 mesi - 4 anni</text>
-<text x="875" y="345" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">durata del programma</text>
-<text x="875" y="375" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">a seconda dell'area di business</text>
+<text x="875" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39" text-anchor="middle">15 months - 4 years</text>
+<text x="875" y="345" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">programme duration</text>
+<text x="875" y="375" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">depending on the business area</text>
 <rect x="70" y="430" width="510" height="180" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="325" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39" text-anchor="middle">9</text>
-<text x="325" y="565" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">aree di business</text>
-<text x="325" y="595" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">da Audit a Technology</text>
+<text x="325" y="565" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">business areas</text>
+<text x="325" y="595" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">from Audit to Technology</text>
 <rect x="620" y="430" width="510" height="180" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
 <text x="875" y="520" font-family="Georgia, 'Times New Roman', serif" font-size="64" fill="#8C2F39" text-anchor="middle">1.500+</text>
-<text x="875" y="565" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">studenti assunti all'anno</text>
-<text x="875" y="595" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">da scuole e università, 2019</text>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: Deloitte Careers, Deloitte UK (comunicato 2023), Cambridge Network, novembre 2026.</text>
+<text x="875" y="565" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A" text-anchor="middle">students hired a year</text>
+<text x="875" y="595" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C" text-anchor="middle">from schools and universities, 2019</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: Deloitte Careers, Deloitte UK (2023 press release), Cambridge Network, November 2026.</text>
 </svg>

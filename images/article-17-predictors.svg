@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="90" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">COSA PREVEDE DAVVERO LA PERFORMANCE SUL LAVORO</text>
-<text x="70" y="147" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Il colloquio libero è il metodo peggiore</text>
-<text x="70" y="192" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#5A544C">Percentuale di performance spiegata da ciascun metodo, revisione di Schmidt e Hunter (1998) citata in Work Rules!</text>
-<text x="70" y="268" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Prove di lavoro (work sample)</text>
+<text x="70" y="90" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">WHAT REALLY PREDICTS JOB PERFORMANCE</text>
+<text x="70" y="147" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">The unstructured interview is the worst method</text>
+<text x="70" y="192" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#5A544C">Share of performance explained by each method, Schmidt and Hunter (1998) review cited in Work Rules!</text>
+<text x="70" y="268" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Work samples (work sample)</text>
 <rect x="70" y="283" width="580" height="44" fill="#8C2F39"/>
 <text x="672" y="316" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39">29%</text>
-<text x="70" y="388" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Test di capacità cognitiva generale</text>
+<text x="70" y="388" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">General cognitive ability tests</text>
 <rect x="70" y="403" width="520" height="44" fill="#8C2F39"/>
 <text x="612" y="436" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39">26%</text>
-<text x="70" y="508" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Colloquio strutturato</text>
+<text x="70" y="508" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Structured interview</text>
 <rect x="70" y="523" width="520" height="44" fill="#8C2F39"/>
 <text x="612" y="556" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39">26%</text>
-<text x="70" y="628" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Colloquio non strutturato</text>
+<text x="70" y="628" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#1A1A1A">Unstructured interview</text>
 <rect x="70" y="643" width="280" height="44" fill="#C9B8A8"/>
 <text x="372" y="676" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#8C2F39">14%</text>
 </svg>
