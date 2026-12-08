@@ -1,29 +1,29 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">I PERCORSI NEGLI STATI UNITI, COORTE FEBBRAIO 2027</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Sei percorsi, una regola: niente laurea richiesta</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">US TRACKS, FEBRUARY 2027 COHORT</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Six tracks, one rule: no degree required</text>
 <line x1="70" y1="200" x2="1130" y2="200" stroke="#8C2F39" stroke-width="3"/>
-<text x="70" y="245" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Percorso</text>
-<text x="560" y="245" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Durata</text>
-<text x="760" y="245" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Retribuzione annua USA</text>
+<text x="70" y="245" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Track</text>
+<text x="560" y="245" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">Duration</text>
+<text x="760" y="245" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#8C2F39">US annual pay</text>
 <line x1="70" y1="265" x2="1130" y2="265" stroke="#8C2F39" stroke-width="1"/>
 <text x="70" y="315" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Data Analytics</text>
-<text x="560" y="315" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 mesi</text>
-<text x="760" y="315" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">47.500 - 63.500 $</text>
+<text x="560" y="315" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 months</text>
+<text x="760" y="315" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">$47,500 - $63,500</text>
 <text x="70" y="375" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Digital Marketing</text>
-<text x="560" y="375" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 mesi</text>
-<text x="760" y="375" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">47.500 - 63.500 $</text>
+<text x="560" y="375" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 months</text>
+<text x="760" y="375" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">$47,500 - $63,500</text>
 <text x="70" y="435" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">IT Support</text>
-<text x="560" y="435" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 mesi</text>
-<text x="760" y="435" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Paga oraria</text>
+<text x="560" y="435" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 months</text>
+<text x="760" y="435" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Hourly pay</text>
 <text x="70" y="495" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Project Management</text>
-<text x="560" y="495" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 mesi</text>
-<text x="760" y="495" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">54.000 - 72.000 $</text>
+<text x="560" y="495" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 months</text>
+<text x="760" y="495" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">$54,000 - $72,000</text>
 <text x="70" y="555" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">UX Design</text>
-<text x="560" y="555" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 mesi</text>
-<text x="760" y="555" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">54.000 - 72.000 $</text>
+<text x="560" y="555" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">18 months</text>
+<text x="760" y="555" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">$54,000 - $72,000</text>
 <text x="70" y="615" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#1A1A1A">Software Engineering</text>
-<text x="560" y="615" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">24 mesi (Regno Unito)</text>
-<text x="760" y="615" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Tariffe locali</text>
-<text x="70" y="670" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: annunci di Google per la coorte USA di febbraio 2027; le cifre variano per sede e percorso.</text>
+<text x="560" y="615" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">24 months (United Kingdom)</text>
+<text x="760" y="615" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Local rates</text>
+<text x="70" y="670" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: Google job postings for the US February 2027 cohort; figures vary by location and track.</text>
 </svg>
