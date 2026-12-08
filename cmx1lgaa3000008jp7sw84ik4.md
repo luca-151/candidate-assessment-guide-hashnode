@@ -1,117 +1,117 @@
 ---
-title: "L'IA nelle assunzioni nel 2026: cosa rilevano i datori di lavoro e per cosa vengono segnalati i candidati"
+title: "AI in hiring in 2026: what employers detect and what gets candidates flagged"
 datePublished: 2026-11-29T08:45:25.095Z
 cuid: cmx1lgaa3000008jp7sw84ik4
-slug: lia-nelle-assunzioni-nel-2026-cosa-rilevano-i-datori-di-lavoro-e-per-cosa-vengono-segnalati-i-candid
+slug: ai-in-hiring-2026
 cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/f856fbbc-95df-4658-87ce-14d678b859cf.jpg
 
 ---
 
-# L'IA nelle assunzioni nel 2026: cosa rilevano i datori di lavoro e per cosa vengono segnalati i candidati
+# AI in hiring in 2026: what employers detect and what gets candidates flagged
 
-*Ultimo controllo: 29 novembre 2026 · 9 min di lettura*
+*Last checked: 29 November 2026 · 9 min read*
 
-> **Come trattiamo questo tema.** Questo è un approfondimento di categoria. Ogni dato viene da una fonte nominata: il testo di una legge, un atto giudiziario o la dichiarazione di un fornitore. Dove le affermazioni di un fornitore non sono verificate da terzi, il testo lo dice. Nessuna persona citata è citata da altro che non sia materiale pubblicato.
+> **How we cover this topic.** This is a category deep dive. Every fact comes from a named source: the text of a law, a court filing or a vendor's statement. Where a vendor's claims are not verified by third parties, the text says so. No person quoted is quoted from anything other than published material.
 
-## L'IA nelle assunzioni ha smesso di essere una promessa
+## AI in hiring has stopped being a promise
 
-Nel 2026 l'intelligenza artificiale nelle assunzioni non è più una promessa, e non è più nemmeno un esperimento. È regolata da leggi in tre giurisdizioni, è contestata in un'azione collettiva federale negli Stati Uniti, ed è stata in parte ritirata dagli stessi fornitori che l'avevano venduta. Per i candidati la domanda non è più se un algoritmo leggerà la loro candidatura. La domanda è cosa rileva, cosa segnala, e chi risponde quando sbaglia.
+In 2026, artificial intelligence in hiring is no longer a promise, and no longer an experiment either. It is regulated by law in three jurisdictions, it is being challenged in a federal class action in the United States, and it has been partly withdrawn by the very vendors who sold it. For candidates, the question is no longer whether an algorithm will read their application. The question is what it detects, what it flags, and who answers when it gets it wrong.
 
-La risposta cambia a seconda di dove si trova il posto di lavoro. New York, l'Illinois e l'Unione europea hanno scelto tre strade diverse, e la distanza tra loro è la storia di questo articolo.
+The answer changes depending on where the job is. New York, Illinois and the European Union have chosen three different paths, and the distance between them is the story of this article.
 
-## Cosa rilevano davvero gli strumenti
+## What the tools actually detect
 
-Prima delle leggi, conviene chiarire cosa fanno questi strumenti, perché il termine "IA nelle assunzioni" copre tre lavori diversi.
+Before the laws, it is worth clarifying what these tools do, because the term "AI in hiring" covers three different jobs.
 
-Il primo è lo screening dei curriculum: un sistema legge migliaia di candidature, le ordina e decide quali arrivano a un essere umano. È il lavoro più vecchio e più diffuso, ed è anche quello al centro della causa più importante in corso, Mobley contro Workday.
+The first is CV screening: a system reads thousands of applications, ranks them and decides which ones reach a human. It is the oldest and most widespread job, and also the one at the centre of the most important case in progress, Mobley v. Workday.
 
-Il secondo è l'analisi dei video colloqui: il candidato registra le risposte, un sistema trascrive ciò che dice e valuta il testo rispetto ai criteri del ruolo. È il lavoro che ha reso HireVue famosa, e poi controversa.
+The second is video interview analysis: the candidate records their answers, a system transcribes what they say and scores the text against the role's criteria. It is the job that made HireVue famous, and then controversial.
 
-Il terzo è il controllo durante le prove: il proctoring online osserva il candidato mentre sostiene un test e segnala ciò che considera sospetto, dallo sguardo che si sposta a un'altra persona nella stanza, da rumori di fondo a un testo che sembra scritto da un modello linguistico.
+The third is monitoring during tests: online proctoring watches the candidate while they take a test and flags what it considers suspicious, from a gaze shifting away to another person in the room, from background noise to text that looks written by a language model.
 
-Tre lavori diversi, tre tipi di errore diversi. E tre regimi giuridici diversi a disciplinarli.
+Three different jobs, three different kinds of error. And three different legal regimes governing them.
 
-![Cronologia della regolazione: reclamo EPIC alla FTC nel 2019, HireVue abbandona l'analisi facciale nel 2021, New York approva la Local Law 144 nel 2021, Mobley contro Workday nel 2023, applicazione della Local Law 144 nel 2023, AI Act dell'UE in vigore nel 2024, azione collettiva per età certificata nel 2025, obblighi UE per gli usi ad alto rischio nel 2027](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-08-timeline.svg align="center")
+![Regulation timeline: EPIC complaint to the FTC in 2019, HireVue drops facial analysis in 2021, New York passes Local Law 144 in 2021, Mobley v. Workday in 2023, Local Law 144 enforcement in 2023, EU AI Act in force in 2024, age class action certified in 2025, EU high-risk obligations in 2027](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-08-timeline.svg)
 
-## New York: la prima legge con i denti
+## New York: the first law with teeth
 
-La Local Law 144 di New York City, approvata nel 2021, è stata la prima legge al mondo a imporre un controllo concreto sugli strumenti automatizzati di decisione in materia di impiego. È in vigore dal 1 gennaio 2023 e viene applicata dal 5 luglio 2023.
+New York City's Local Law 144, passed in 2021, was the first law in the world to impose a concrete check on automated employment decision tools. It has been in force since 1 January 2023 and enforced since 5 July 2023.
 
-La legge si applica a qualsiasi strumento che, sulla base di apprendimento automatico, statistica o IA, assegni un punteggio, una classifica o una raccomandazione e che assista in modo sostanziale una decisione di assunzione o promozione. Per usarlo a New York, il datore di lavoro deve far eseguire un audit indipendente sui bias prima dell'uso, pubblicare una sintesi dei risultati e avvisare i candidati residenti in città almeno dieci giorni lavorativi prima che lo strumento venga usato.
+The law applies to any tool that, on the basis of machine learning, statistics or AI, assigns a score, a ranking or a recommendation and substantially assists a hiring or promotion decision. To use it in New York, the employer must have an independent bias audit carried out before use, publish a summary of the results, and notify candidates resident in the city at least ten business days before the tool is used.
 
-Due dettagli contano più del resto. Il primo è che l'audit deve calcolare i tassi di selezione e i rapporti di impatto per sesso, etnia e categorie intersezionali, e che la sintesi deve essere pubblica: è così che i candidati, i giornalisti e i ricercatori possono controllare ciò che il fornitore dichiara. Il secondo è che la legge non impone alcuna azione in base ai risultati dell'audit. Un datore di lavoro può pubblicare un audit che mostra un impatto disparato e continuare a usare lo strumento. L'obbligo di non discriminare resta affidato alle leggi antidiscriminazione esistenti.
+Two details matter more than the rest. The first is that the audit must calculate selection rates and impact ratios by sex, ethnicity and intersectional categories, and that the summary must be public: that is how candidates, journalists and researchers can check what the vendor claims. The second is that the law does not require any action based on the audit results. An employer can publish an audit showing a disparate impact and keep using the tool. The duty not to discriminate remains with existing anti-discrimination laws.
 
-E l'obbligo è del datore di lavoro, non del fornitore. È il datore che deve procurarsi l'audit e pubblicarlo, anche se lo strumento lo ha costruito qualcun altro. È una scelta che tornerà nel caso Workday.
+And the duty sits with the employer, not the vendor. It is the employer who must obtain the audit and publish it, even if someone else built the tool. It is a choice that will come back in the Workday case.
 
-## Illinois: il consenso prima di tutto
+## Illinois: consent first
 
-L'Illinois si è mosso prima, e in un'altra direzione. L'Artificial Intelligence Video Interview Act è in vigore dal 1 gennaio 2020 e riguarda solo i video colloqui analizzati dall'IA, ma lo fa con una logica diversa da quella di New York: mette al centro il candidato, non l'audit.
+Illinois moved earlier, and in a different direction. The Artificial Intelligence Video Interview Act has been in force since 1 January 2020 and covers only AI-analysed video interviews, but it does so with a different logic from New York's: it puts the candidate at the centre, not the audit.
 
-Prima di chiedere a un candidato di registrare un video colloquio, il datore di lavoro deve avvisarlo che l'IA potrà essere usata, spiegargli come funziona la tecnologia e quali caratteristiche generali valuta, e ottenere il suo consenso. Senza consenso, l'IA non può essere usata per valutare quel candidato. I video possono essere condivisi solo con chi serve a valutare l'idoneità, e su richiesta del candidato devono essere cancellati entro 30 giorni, copie di backup comprese.
+Before asking a candidate to record a video interview, the employer must tell them that AI may be used, explain how the technology works and which general characteristics it assesses, and obtain their consent. Without consent, AI cannot be used to assess that candidate. Videos may be shared only with those who need them to assess suitability, and at the candidate's request they must be deleted within 30 days, backup copies included.
 
-Dal 1 gennaio 2022 si è aggiunta una rendicontazione demografica per i datori di lavoro che si affidano esclusivamente all'analisi dell'IA per decidere chi invitare a un colloquio in presenza. La legge lascia aperte molte questioni, tra cui che cosa conti come spiegazione sufficiente, ma resta l'unica legge americana che dà al candidato un diritto di veto preventivo: niente consenso, niente analisi.
+From 1 January 2022, demographic reporting was added for employers that rely exclusively on AI analysis to decide who to invite to an in-person interview. The law leaves many questions open, including what counts as a sufficient explanation, but it remains the only American law that gives the candidate a preventive right of veto: no consent, no analysis.
 
-## Europa: l'AI Act e il rinvio al dicembre 2027
+## Europe: the AI Act and the postponement to December 2027
 
-L'Unione europea ha scelto la strada più ampia. L'AI Act, regolamento 2024/1689, in vigore dal 1 agosto 2024, classifica come sistemi ad alto rischio gli strumenti usati per il reclutamento e la selezione, per la pubblicità mirata delle offerte, per l'analisi e il filtraggio delle candidature e per la valutazione dei candidati. Rientrano nello stesso elenco anche gli strumenti per promozioni, licenziamenti, assegnazione dei compiti e monitoraggio dei dipendenti.
+The European Union chose the broadest path. The AI Act, Regulation 2024/1689, in force since 1 August 2024, classifies as high-risk the tools used for recruitment and selection, for targeted advertising of vacancies, for analysing and filtering applications and for assessing candidates. The same list also covers tools for promotions, dismissals, task allocation and employee monitoring.
 
-Gli obblighi per i sistemi ad alto rischio, che comprendono valutazione dei rischi, documentazione tecnica, test sui bias, sorveglianza umana, trasparenza e monitoraggio continuo, dovevano scattare il 2 agosto 2026. Non è successo. Il Digital Omnibus sull'IA, regolamento UE 2026/1744, li ha spostati al 2 dicembre 2027, con la motivazione esplicita che gli standard, le linee guida e le autorità nazionali non erano pronti in tempo. La classificazione non è cambiata: uno strumento ad alto rischio resta ad alto rischio, cambia solo la data.
+The obligations for high-risk systems, which include risk assessment, technical documentation, bias testing, human oversight, transparency and continuous monitoring, were due to take effect on 2 August 2026. That did not happen. The Digital Omnibus on AI, EU Regulation 2026/1744, moved them to 2 December 2027, with the explicit reasoning that standards, guidelines and national authorities were not ready in time. The classification has not changed: a high-risk tool remains high-risk, only the date changes.
 
-Due parti dell'AI Act sono già in vigore e contano già oggi. Il riconoscimento delle emozioni sul luogo di lavoro è tra le pratiche vietate dal febbraio 2025: qualsiasi strumento che dichiari di leggere l'umore o la sincerità di un candidato da un video merita un esame molto attento già ora. E l'articolo 86 dà a chi è soggetto a una decisione presa da un sistema ad alto rischio il diritto di chiedere una spiegazione dei fattori principali alla base della decisione. I registri generati da questi sistemi devono essere conservati per almeno sei mesi.
+Two parts of the AI Act are already in force and already matter today. Emotion recognition in the workplace is among the practices banned since February 2025: any tool that claims to read a candidate's mood or sincerity from a video deserves very close scrutiny already now. And Article 86 gives anyone subject to a decision taken by a high-risk system the right to ask for an explanation of the main factors behind the decision. Logs generated by these systems must be kept for at least six months.
 
-![Tre regimi a confronto: New York City, audit indipendente e sintesi pubblica; Illinois, preavviso, spiegazione e consenso; Unione europea, usi ad alto rischio e obblighi dal 2 dicembre 2027](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-08-rules.svg align="center")
+![Three regimes compared: New York City, independent audit and public summary; Illinois, notice, explanation and consent; European Union, high-risk uses and obligations from 2 December 2027](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-08-rules.svg)
 
-## Il caso Workday: quando il fornitore diventa parte in causa
+## The Workday case: when the vendor becomes a party
 
-La causa più importante nel settore non è contro un datore di lavoro. È contro Workday, il fornitore del software.
+The most important case in the sector is not against an employer. It is against Workday, the software vendor.
 
-Mobley contro Workday, depositata nel febbraio 2023 presso la corte federale della California settentrionale (n. 3:23-cv-00770), sostiene che gli strumenti di selezione di Workday abbiano avuto un impatto disparato sui candidati per razza, età e disabilità. Il ricorrente principale, Derek Mobley, afferma di essere stato respinto da oltre 100 posti di lavoro presso aziende che usano la piattaforma, spesso con rifiuti automatici entro un'ora dalla candidatura o nel cuore della notte.
+Mobley v. Workday, filed in February 2023 in the US District Court for the Northern District of California (No. 3:23-cv-00770), alleges that Workday's screening tools had a disparate impact on candidates by race, age and disability. The lead plaintiff, Derek Mobley, says he was rejected from more than 100 jobs at companies using the platform, often with automatic rejections within an hour of applying or in the middle of the night.
 
-La causa è insolita perché prende di mira il fornitore e non i datori di lavoro. Nel luglio 2024 la giudice Rita F. Lin ha lasciato procedere le accuse principali, accogliendo la teoria secondo cui Workday può rispondere come agente dei datori di lavoro che usano i suoi strumenti, e non solo come venditore di software. Il 16 maggio 2025 la giudice ha certificato in via preliminare un'azione collettiva nazionale ai sensi della legge federale contro la discriminazione per età, per i candidati dai 40 anni in su che dal 24 settembre 2020 hanno presentato domanda tramite la piattaforma Workday e non hanno ricevuto una raccomandazione di assunzione. La finestra di adesione si è chiusa il 7 marzo 2026, con oltre 15.000 adesioni.
+The case is unusual because it targets the vendor rather than the employers. In July 2024, Judge Rita F. Lin let the main claims proceed, accepting the theory that Workday can be liable as an agent of the employers using its tools, and not only as a software seller. On 16 May 2025 the judge preliminarily certified a nationwide class action under the federal age discrimination law, for candidates aged 40 and over who since 24 September 2020 applied through the Workday platform and did not receive a hiring recommendation. The opt-in window closed on 7 March 2026, with more than 15,000 members.
 
-Il 14 settembre 2026 i ricorrenti hanno chiesto la certificazione come class action per tre strumenti specifici: HiredScore Spotlight, che assegna punteggi e ordina i candidati, Fetch, che cerca e raccomanda candidati anche tra chi non ha presentato domanda, e Candidate Skills Match, che abbina i candidati alle offerte in base alle competenze. L'udienza è fissata per il 9 marzo 2027. Al momento non c'è una sentenza, non c'è un accordo e non c'è nulla da reclamare. Workday nega le accuse e nessuna è stata provata.
+On 14 September 2026 the plaintiffs asked for class action certification for three specific tools: HiredScore Spotlight, which scores and ranks candidates, Fetch, which finds and recommends candidates including among those who did not apply, and Candidate Skills Match, which matches candidates to vacancies based on skills. The hearing is set for 9 March 2027. At the moment there is no judgment, no settlement and nothing to claim. Workday denies the allegations and none has been proven.
 
-Il punto che interessa i candidati è un altro. Se la teoria dell'agente regge, il fornitore che costruisce un sistema di selezione condiviso da migliaia di datori di lavoro non potrà più dire che la responsabilità è solo di chi lo usa. E se cade, la responsabilità resterà dove l'ha messa New York: sul datore di lavoro, che però spesso non ha modo di controllare ciò che lo strumento fa davvero.
+The point that matters for candidates is another one. If the agency theory holds, the vendor that builds a screening system shared by thousands of employers will no longer be able to say that responsibility lies only with those who use it. And if it falls, responsibility will stay where New York put it: with the employer, who often has no way of checking what the tool actually does.
 
-## HireVue e il ritiro dell'analisi facciale
+## HireVue and the withdrawal of facial analysis
 
-La storia che ha insegnato al settore a fare marcia indietro è quella di HireVue. Nel 2019 l'associazione per la privacy EPIC ha presentato un reclamo alla Federal Trade Commission contro l'uso da parte di HireVue dell'analisi facciale e di algoritmi opachi. Il 12 gennaio 2021 HireVue ha annunciato di aver rimosso l'analisi visiva dai suoi nuovi modelli di valutazione, una rimozione che secondo l'azienda era già avvenuta all'inizio del 2020.
+The story that taught the sector to reverse course is HireVue's. In 2019 the privacy association EPIC filed a complaint with the Federal Trade Commission against HireVue's use of facial analysis and opaque algorithms. On 12 January 2021 HireVue announced it had removed visual analysis from its new assessment models, a removal the company said had already happened in early 2020.
 
-Il motivo dichiarato fu la mancanza di consenso nella comunità scientifica e il fatto che i progressi nell'elaborazione del linguaggio naturale avevano aumentato il potere predittivo del testo. Secondo Fortune, che riportò l'annuncio, i segnali non verbali contribuivano per circa lo 0,25% al potere predittivo dei modelli: troppo poco per giustificare i rischi di bias.
+The stated reason was the lack of consensus in the scientific community and the fact that advances in natural language processing had increased the predictive power of text. According to Fortune, which reported the announcement, non-verbal signals contributed about 0.25% of the models' predictive power: too little to justify the bias risks.
 
-Oggi HireVue dichiara che la sua IA valuta esclusivamente ciò che dice il candidato: le risposte vengono trascritte e il testo viene valutato rispetto ai criteri del ruolo, senza analisi delle espressioni facciali, del linguaggio del corpo, dello sfondo o del tono di voce. Sono dichiarazioni del fornitore, non risultati indipendenti, e vanno lette come tali. Ma il fatto che il fornitore più esaminato del settore abbia dovuto ritirare una funzione che aveva venduto per anni resta la lezione centrale: gli strumenti vengono distribuiti su larga scala prima che la loro validità sia stabilita, e i danni emergono solo quando la pressione esterna diventa troppo forte per essere ignorata.
+Today HireVue states that its AI assesses exclusively what the candidate says: answers are transcribed and the text is scored against the role's criteria, with no analysis of facial expressions, body language, background or tone of voice. These are vendor statements, not independent findings, and should be read as such. But the fact that the most scrutinised vendor in the sector had to withdraw a feature it had sold for years remains the central lesson: tools are rolled out at scale before their validity is established, and harms only emerge when external pressure becomes too strong to ignore.
 
-## Per cosa vengono segnalati i candidati
+## What candidates get flagged for
 
-Fin qui ciò che rilevano i datori di lavoro. L'altra metà della storia è ciò per cui i candidati vengono segnalati, spesso senza saperlo.
+So far, what employers detect. The other half of the story is what candidates get flagged for, often without knowing it.
 
-La prima segnalazione è il proctoring. Durante un test online sorvegliato, il sistema può segnalare lo sguardo che si sposta dallo schermo, una seconda persona nella stanza, un rumore di fondo o un cambio di finestra. I fornitori dichiarano che le segnalazioni sono solo indizi per un revisore umano, ma i candidati quasi mai vedono la segnalazione, e quasi mai sanno se ha pesato sulla decisione.
+The first flag is proctoring. During a supervised online test, the system can flag a gaze shifting away from the screen, a second person in the room, a background noise or a change of window. Vendors state that flags are only clues for a human reviewer, but candidates almost never see the flag, and almost never know whether it weighed on the decision.
 
-La seconda è il testo generato dall'IA. Sempre più strumenti di screening dichiarano di rilevare curriculum e lettere di presentazione scritti da un modello linguistico. I tassi di errore di questi rilevatori non sono quasi mai pubblicati, e i falsi positivi colpiscono in modo particolare chi scrive in una seconda lingua o con uno stile formale e prevedibile. Un candidato segnalato come "generato dall'IA" viene scartato in silenzio, senza alcuna possibilità di replica.
+The second is AI-generated text. More and more screening tools claim to detect CVs and cover letters written by a language model. The error rates of these detectors are almost never published, and false positives hit in particular those who write in a second language or with a formal, predictable style. A candidate flagged as "AI-generated" is discarded in silence, with no chance to reply.
 
-La terza è la più banale e la più diffusa: il mancato superamento del ranking. Un curriculum che non contiene le parole chiave giuste, un percorso non lineare, un titolo di studio che il sistema non riconosce. Nessuna segnalazione esplicita, solo un punteggio troppo basso per arrivare a un essere umano. È la forma di segnalazione che colpisce più candidati di tutte le altre messe insieme, ed è anche quella su cui i candidati hanno meno informazioni, perché quasi nessun fornitore pubblica come funziona il suo ordinamento.
+The third is the most banal and the most widespread: failing to pass the ranking. A CV that does not contain the right keywords, a non-linear career path, a degree the system does not recognise. No explicit flag, just a score too low to reach a human. It is the form of flagging that hits more candidates than all the others put together, and also the one on which candidates have the least information, because almost no vendor publishes how its ranking works.
 
-Il filo comune è l'asimmetria. I datori di lavoro vedono punteggi, classifiche e segnalazioni. I candidati vedono un silenzio, o un rifiuto automatico. Le leggi di New York, Illinois e Unione europea riducono questa asimmetria in modi diversi, ma nessuna la elimina.
+The common thread is asymmetry. Employers see scores, rankings and flags. Candidates see silence, or an automatic rejection. The laws of New York, Illinois and the European Union reduce this asymmetry in different ways, but none eliminates it.
 
-## Cosa significa per i candidati
+## What it means for candidates
 
-**Chiedete se viene usata l'IA, e pretendete una risposta.** A New York, in Illinois e nell'Unione europea avete diritto a saperlo prima della valutazione. Se un datore di lavoro non sa rispondere, è già un'informazione utile.
+**Ask whether AI is used, and insist on an answer.** In New York, Illinois and the European Union you have the right to know before the assessment. If an employer cannot answer, that is already useful information.
 
-**Chiedete una spiegazione quando venite scartati.** Nell'Unione europea l'articolo 86 dell'AI Act vi dà il diritto di chiedere i fattori principali alla base di una decisione presa da un sistema ad alto rischio. Negli Stati Uniti non esiste un diritto equivalente, ma chiedere costa poco e a volte ottiene una risposta umana.
+**Ask for an explanation when you are rejected.** In the European Union, Article 86 of the AI Act gives you the right to ask for the main factors behind a decision taken by a high-risk system. In the United States there is no equivalent right, but asking costs little and sometimes gets a human answer.
 
-**Non affidatevi a testi interamente generati dall'IA.** Un curriculum o una lettera scritti da un modello possono farvi segnalare dai rilevatori, e un testo generico vi fa perdere comunque nel ranking. Usate l'IA per la bozza, poi riscrivete con i vostri dettagli.
+**Do not rely on fully AI-generated text.** A CV or letter written by a model can get you flagged by detectors, and a generic text loses in the ranking anyway. Use AI for the draft, then rewrite it with your own details.
 
-**Nei video colloqui, parlate in modo chiaro e guardate la camera.** I fornitori dichiarano di valutare solo ciò che dite, ma un essere umano vedrà comunque la registrazione. Un ambiente ordinato e un audio pulito aiutano in entrambi i casi.
+**In video interviews, speak clearly and look at the camera.** Vendors state they assess only what you say, but a human will still watch the recording. A tidy setting and clean audio help in both cases.
 
-**Conservate tutto.** Copie delle candidature, delle e-mail di conferma, delle informative ricevute. Se un giorno doveste contestare una decisione, o aderire a un'azione collettiva come quella contro Workday, la documentazione è ciò che conta.
+**Keep everything.** Copies of applications, confirmation emails, notices received. If one day you need to challenge a decision, or join a class action like the one against Workday, documentation is what counts.
 
-**Guardate le leggi, non le promesse dei fornitori.** La storia di HireVue mostra che le funzioni vengono ritirate solo sotto pressione. Le leggi, con le loro date e i loro obblighi, sono la misura più affidabile di ciò che cambierà davvero.
+**Watch the laws, not the vendors' promises.** The HireVue story shows that features are only withdrawn under pressure. The laws, with their dates and obligations, are the most reliable measure of what will actually change.
 
-## Fonti
+## Sources
 
-- NYC Department of Consumer and Worker Protection, domande frequenti sulla Local Law 144 del 2021: audit sui bias, sintesi pubblica, preavviso ai candidati; in vigore dal 1 gennaio 2023, applicazione dal 5 luglio 2023.
-- Illinois General Assembly, Artificial Intelligence Video Interview Act (820 ILCS 42), in vigore dal 1 gennaio 2020: preavviso, spiegazione, consenso, condivisione limitata, cancellazione entro 30 giorni.
-- Regolamento UE 2024/1689 (AI Act), in vigore dal 1 agosto 2024, allegato III punto 4; regolamento UE 2026/1744 (Digital Omnibus), che sposta gli obblighi per gli usi ad alto rischio al 2 dicembre 2027.
-- Mobley contro Workday Inc., n. 3:23-cv-00770, corte distrettuale degli Stati Uniti per il distretto settentrionale della California: ricorso febbraio 2023; accuse principali ammesse luglio 2024; certificazione preliminare dell'azione collettiva per età, 16 maggio 2025; oltre 15.000 adesioni; richiesta di certificazione come class action, 14 settembre 2026; udienza fissata al 9 marzo 2027. Nessuna sentenza, nessun accordo.
-- HireVue, annuncio del 12 gennaio 2021 sulla rimozione dell'analisi visiva; reclamo EPIC alla FTC, 2019; resoconto di Fortune sul contributo dei segnali non verbali, circa lo 0,25%.
-- Dichiarazione di HireVue sull'IA spiegabile, 2025: l'IA valuta solo ciò che dice il candidato.
+- NYC Department of Consumer and Worker Protection, FAQs on Local Law 144 of 2021: bias audits, public summary, notice to candidates; in force since 1 January 2023, enforced since 5 July 2023.
+- Illinois General Assembly, Artificial Intelligence Video Interview Act (820 ILCS 42), in force since 1 January 2020: notice, explanation, consent, limited sharing, deletion within 30 days.
+- EU Regulation 2024/1689 (AI Act), in force since 1 August 2024, Annex III point 4; EU Regulation 2026/1744 (Digital Omnibus), which moves high-risk obligations to 2 December 2027.
+- Mobley v. Workday Inc., No. 3:23-cv-00770, US District Court for the Northern District of California: complaint February 2023; main claims allowed July 2024; preliminary certification of the age class action, 16 May 2025; more than 15,000 members; class action certification request, 14 September 2026; hearing set for 9 March 2027. No judgment, no settlement.
+- HireVue, announcement of 12 January 2021 on removing visual analysis; EPIC complaint to the FTC, 2019; Fortune report on the contribution of non-verbal signals, about 0.25%.
+- HireVue statement on explainable AI, 2025: the AI assesses only what the candidate says.
