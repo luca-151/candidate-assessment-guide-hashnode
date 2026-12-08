@@ -1,7 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
 <rect width="1200" height="700" fill="#FAF6EF"/>
-<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">IMBROGLI NELLA SELEZIONE, ISE 2026</text>
-<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Tre anni di crescita, senza soste</text>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">MISCONDUCT IN SELECTION, ISE 2026</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Three years of growth, no let-up</text>
 <line x1="70" y1="200" x2="1130" y2="200" stroke="#8C2F39" stroke-width="3"/>
 <rect x="150" y="238" width="180" height="322" fill="#8C2F39"/>
 <text x="240" y="215" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#8C2F39" text-anchor="middle">78%</text>
@@ -13,5 +13,5 @@
 <text x="960" y="157" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#8C2F39" text-anchor="middle">92%</text>
 <text x="960" y="600" font-family="Helvetica, Arial, sans-serif" font-size="24" fill="#1A1A1A" text-anchor="middle">2026</text>
 <line x1="70" y1="560" x2="1130" y2="560" stroke="#1A1A1A" stroke-width="2"/>
-<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Fonte: ISE Student Recruitment Survey, 155 datori di lavoro; quota che ha sospettato o accertato scorrettezze.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: ISE Student Recruitment Survey, 155 employers; share that suspected or confirmed misconduct.</text>
 </svg>
