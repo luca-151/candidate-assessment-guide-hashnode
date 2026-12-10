@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">ISE 2026: WHAT EMPLOYERS DID</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">The average hides the split</text>
+<rect x="70" y="200" width="340" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="110" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#8C2F39">45%</text>
+<text x="110" y="350" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">of employers increased</text>
+<text x="110" y="383" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">graduate hiring</text>
+<rect x="430" y="200" width="340" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="470" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#8C2F39">15%</text>
+<text x="470" y="350" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">kept hiring at the</text>
+<text x="470" y="383" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">same level</text>
+<rect x="790" y="200" width="340" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="830" y="300" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#8C2F39">40%</text>
+<text x="830" y="350" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">cut their graduate</text>
+<text x="830" y="383" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">intake</text>
+<text x="70" y="505" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#1A1A1A">The typical employer did not grow at all.</text>
+<text x="70" y="550" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Excluding a few very large employers, hiring grew by only 0.8%.</text>
+<text x="70" y="583" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">The median employer reported no change in 2025/26, and expects</text>
+<text x="70" y="616" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">no change in 2026/27 either.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: ISE Student Recruitment Report 2026, 155 employers, published 14 October 2026.</text>
+</svg>

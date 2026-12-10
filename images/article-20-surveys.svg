@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="95" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">GRADUATE HIRING, ISE VS HIGH FLIERS</text>
+<text x="70" y="152" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">Two surveys, two stories</text>
+<rect x="70" y="200" width="520" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="110" y="255" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C">ISE, 155 LARGE EMPLOYERS</text>
+<text x="110" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#8C2F39">+4%</text>
+<text x="110" y="385" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">graduate hiring in 2025/26</text>
+<text x="110" y="418" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Forecast for 2026/27: +7%</text>
+<rect x="610" y="200" width="520" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="650" y="255" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#5A544C">HIGH FLIERS, 100 LEADING EMPLOYERS</text>
+<text x="650" y="340" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#8C2F39">-5.1%</text>
+<text x="650" y="385" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">graduate hiring in 2025</text>
+<text x="650" y="418" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Forecast for 2026: -0.5%</text>
+<text x="70" y="500" font-family="Georgia, 'Times New Roman', serif" font-size="34" fill="#1A1A1A">Same market, different populations.</text>
+<text x="70" y="545" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">ISE counts hires at employers with structured early careers</text>
+<text x="70" y="578" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">programmes. High Fliers counts vacancies on graduate schemes.</text>
+<text x="70" y="665" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Sources: ISE Student Recruitment Report 2026 (14 Oct 2026); High Fliers, The Graduate Market in 2026 (Feb 2026).</text>
+</svg>
