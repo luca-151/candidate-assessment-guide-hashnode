@@ -12,6 +12,8 @@ tags: artificial-intelligence, hiring, careers
 
 Most AI job tools live in the cloud, hold your career history on their servers, and compete on how many applications they can send for you. [GyaanStack Apply](https://apply.gyaanstack.com) takes the opposite position on all three points. It is free, open source and self-hosted: it runs on the candidate's own computer, writes resumes and cover letters only from what is in the candidate's profile, marks missing skills as gaps instead of inventing them, and never submits an application on its own. We asked the team behind it where they draw the lines, and what they see in the GenAI job market they track every day in India.
 
+![GyaanStack Apply logo](https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/fc540116-9745-410f-814e-fe1ad15b9db3.png align="center")
+
 ## Why self-hosted?
 
 A resume holds a lot of private detail: your full work history, contact details, sometimes salary and notice period. A job search also says something you may not want known, for example that you're looking while still employed. We didn't think that data should sit on yet another company's server. [GyaanStack Apply](https://apply.gyaanstack.com) is free and open source, built on open-source foundations, and it runs on the candidate's own computer. Their profile, drafts and tracker stay with them. If they use a hosted model, only the text needed for that one request goes to the model provider they picked.
