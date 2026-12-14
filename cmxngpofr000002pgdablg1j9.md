@@ -3,8 +3,11 @@ title: "The CV that refuses to invent: the Hirevelle team on rebuilding a resume
 datePublished: 2026-12-14T16:03:41.150Z
 cuid: cmxngpofr000002pgdablg1j9
 slug: the-cv-that-refuses-to-invent-hirevelle-team-on-rebuilding-a-resume-from-your-own-facts
+cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/4f94bc6d-e3d2-4a5c-9cee-3bfc642115ac.png
 
 ---
+
+![Hirevelle logo](https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/7579d623-942a-4b2a-a495-52f239bfb85d.png align="center")
 
 *Interview with the Hirevelle team at Cardzo Entertainment. Cardzo Entertainment LLP is a small software studio in India. Hirevelle is its CV and LinkedIn checker for job seekers in any field:* [*hirevelle.cardzo.co.in*](https://hirevelle.cardzo.co.in)*.*
 
