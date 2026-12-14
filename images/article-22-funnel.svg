@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="90" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">CIVIL SERVICE FAST STREAM, 2026 INTAKE</text>
+<text x="70" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">One in a hundred gets through</text>
+<rect x="70" y="200" width="330" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="100" y="255" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">REGISTRATIONS</text>
+<text x="100" y="345" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#8C2F39">78,407</text>
+<text x="100" y="395" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A">people registered</text>
+<rect x="435" y="200" width="330" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="465" y="255" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">FIRST-PREFERENCE APPLICATIONS</text>
+<text x="465" y="345" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#8C2F39">69,046</text>
+<text x="465" y="395" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A">applications counted</text>
+<rect x="800" y="200" width="330" height="230" fill="#FFFFFF" stroke="#8C2F39" stroke-width="2"/>
+<text x="830" y="255" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">RECOMMENDED</text>
+<text x="830" y="345" font-family="Georgia, 'Times New Roman', serif" font-size="62" fill="#8C2F39">703</text>
+<text x="830" y="395" font-family="Helvetica, Arial, sans-serif" font-size="21" fill="#1A1A1A">for appointment, 1.0%</text>
+<text x="70" y="510" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#1A1A1A">654 vacancies. About 98 first-preference applications</text>
+<text x="70" y="555" font-family="Georgia, 'Times New Roman', serif" font-size="32" fill="#1A1A1A">for every person recommended.</text>
+<text x="70" y="630" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Source: Cabinet Office, Civil Service Fast Stream recruitment data 2026, GOV.UK.</text>
+</svg>

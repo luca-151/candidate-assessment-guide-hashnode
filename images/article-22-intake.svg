@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="90" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">FAST STREAM INTAKE, RECOMMENDED FOR APPOINTMENT</text>
+<text x="70" y="150" font-family="Georgia, 'Times New Roman', serif" font-size="46" fill="#1A1A1A">A smaller door, a longer queue</text>
+<rect x="120" y="230" width="150" height="300" fill="#8C2F39"/>
+<text x="120" y="210" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#1A1A1A">1,084</text>
+<text x="150" y="570" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">2023</text>
+<rect x="380" y="257" width="150" height="273" fill="#8C2F39" opacity="0.85"/>
+<text x="390" y="237" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#1A1A1A">986</text>
+<text x="410" y="570" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">2024</text>
+<rect x="640" y="321" width="150" height="209" fill="#8C2F39" opacity="0.7"/>
+<text x="650" y="301" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#1A1A1A">754</text>
+<text x="670" y="570" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">2025</text>
+<rect x="900" y="335" width="150" height="195" fill="#8C2F39" opacity="0.55"/>
+<text x="910" y="315" font-family="Georgia, 'Times New Roman', serif" font-size="36" fill="#1A1A1A">703</text>
+<text x="930" y="570" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">2026</text>
+<text x="70" y="640" font-family="Helvetica, Arial, sans-serif" font-size="20" fill="#5A544C">Sources: Cabinet Office recruitment data via GOV.UK; Civil Service World, 2026.</text>
+</svg>
