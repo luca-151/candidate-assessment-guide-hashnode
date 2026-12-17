@@ -120,3 +120,9 @@ Practice removes the format shock: you learn the rules, the clock and the contro
 - Game Assessment Prep, "Best Alternatives to Graduates First" (January 2026): Graduates First's €29.95 price and game list.
 
 *Corrections: if any figure in this article is wrong or out of date, tell us and we will fix it with a dated note, not a silent edit.*
+
+## More from Candidate Assessment Guide
+
+- [AI in hiring in 2026](https://candidateassessmentguide.com/ai-in-hiring-2026)
+- [Multiverse: the apprenticeship unicorn](https://candidateassessmentguide.com/multiverse-the-apprenticeship-unicorn-at-the-crossroads-of-degrees-and-skills)
+- [Skills-based hiring in 2026](https://candidateassessmentguide.com/skills-based-hiring-2026-promise-numbers-gap)
