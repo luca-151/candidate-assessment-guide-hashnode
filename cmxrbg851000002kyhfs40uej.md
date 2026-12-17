@@ -1,5 +1,6 @@
 ---
 title: "Casper and Kira Talent: the admissions assessments, explained"
+seoTitle: "Casper and Kira Talent Explained"
 datePublished: 2026-12-17T08:47:26.743Z
 cuid: cmxrbg851000002kyhfs40uej
 slug: casper-and-kira-talent-the-admissions-assessments-explained
