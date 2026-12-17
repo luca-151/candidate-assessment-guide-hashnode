@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/f856fbbc
 
 ---
 
-# AI in hiring in 2026: what employers detect and what gets candidates flagged
-
 *Last checked: 29 November 2026 · 9 min read*
 
 > **How we cover this topic.** This is a category deep dive. Every fact comes from a named source: the text of a law, a court filing or a vendor's statement. Where a vendor's claims are not verified by third parties, the text says so. No person quoted is quoted from anything other than published material.
@@ -115,3 +113,9 @@ The common thread is asymmetry. Employers see scores, rankings and flags. Candid
 - Mobley v. Workday Inc., No. 3:23-cv-00770, US District Court for the Northern District of California: complaint February 2023; main claims allowed July 2024; preliminary certification of the age class action, 16 May 2025; more than 15,000 members; class action certification request, 14 September 2026; hearing set for 9 March 2027. No judgment, no settlement.
 - HireVue, announcement of 12 January 2021 on removing visual analysis; EPIC complaint to the FTC, 2019; Fortune report on the contribution of non-verbal signals, about 0.25%.
 - HireVue statement on explainable AI, 2025: the AI assesses only what the candidate says.
+
+## More from Candidate Assessment Guide
+
+- [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
+- [Contact Candidate Assessment Guide](https://candidateassessmentguide.com/page/contact)
+- [Your featured badge](https://candidateassessmentguide.com/page/featured-badge)
