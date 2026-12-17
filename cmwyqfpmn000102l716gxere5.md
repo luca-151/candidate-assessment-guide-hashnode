@@ -79,3 +79,7 @@ The ISE's 2025 survey gave a median starting salary of £33,000 for graduates. T
 - [Featured on](https://candidateassessmentguide.com/page/featured-on)
 - [UK Graduate Hiring in 2026: 141 Applications per Vacancy](https://candidateassessmentguide.com/uk-graduate-hiring-2026-141-applications-per-vacancy)
 - [AI in hiring in 2026](https://candidateassessmentguide.com/ai-in-hiring-2026)
+
+## Related reading
+
+- [Internships in 2026: 63.1% become full-time jobs](https://candidateassessmentguide.com/internships-2026-63-percent-become-full-time-jobs)
