@@ -1,5 +1,6 @@
 ---
 title: "The CV that refuses to invent: the Hirevelle team on rebuilding a resume from your own facts"
+seoTitle: "Hirevelle Team Interview: CVs Without Invention"
 datePublished: 2026-12-14T16:03:41.150Z
 cuid: cmxngpofr000002pgdablg1j9
 slug: the-cv-that-refuses-to-invent-hirevelle-team-on-rebuilding-a-resume-from-your-own-facts
