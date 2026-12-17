@@ -1,5 +1,6 @@
 ---
 title: "HireVue vs Arctic Shores vs pymetrics vs Cappfinity: how the assessments differ"
+seoTitle: "HireVue vs Arctic Shores vs pymetrics vs Cappfinity"
 datePublished: 2026-11-26T15:12:08.048Z
 cuid: cmwxoy1t0000002qk8j9k9axy
 slug: hirevue-vs-arctic-shores-vs-pymetrics-vs-cappfinity-how-the-assessments-differ
