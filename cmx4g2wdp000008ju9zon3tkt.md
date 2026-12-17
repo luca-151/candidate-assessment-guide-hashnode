@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/3e1b3615
 
 ---
 
-# Internships in 2026: 63.1% become full-time jobs
-
 *Last checked: 1 December 2026 · 8 min read*
 
 > **How we cover this topic.** This is a spotlight in the Category Spotlights series. The main figures come from the 2026 Internship and Co-op Report of the National Association of Colleges and Employers (NACE), the annual survey of US employers' internship programs, with sample and dates given in the text. NACE data describe the United States: where the context is different, for example in the UK, the text says so.
@@ -68,3 +66,9 @@ NACE data describe the United States, and the British market works differently: 
 - ResumeTemplates, July 2026 survey of 1,000 hiring managers at American companies with more than 100 employees: only 39% would consider a graduate with no internship.
 - Strada Education Foundation, analysis of US federal data: a paid internship predicts $3,096 more pay in the first year, holding degree subject, gender and race constant.
 - Institute of Student Employers, Student Recruitment Survey 2026: 96 applications per apprenticeship place and 141 per graduate role in the UK.
+
+## More from Candidate Assessment Guide
+
+- [AI in hiring in 2026](https://candidateassessmentguide.com/ai-in-hiring-2026)
+- [Multiverse: the apprenticeship unicorn](https://candidateassessmentguide.com/multiverse-the-apprenticeship-unicorn-at-the-crossroads-of-degrees-and-skills)
+- [Skills-based hiring in 2026](https://candidateassessmentguide.com/skills-based-hiring-2026-promise-numbers-gap)
