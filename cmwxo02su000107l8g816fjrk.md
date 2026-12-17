@@ -1,6 +1,7 @@
 ---
 title: "HireVue Game Prep Compared: JobTestPrep vs GameTestPrep vs Game Assessment Prep vs Graduates First vs Candidate Falcon"
 seoTitle: "HireVue Game Prep Compared: 5 Tools Reviewed"
+seoDescription: "HireVue game prep compared: five tools scored on games covered, free tiers, price, timing and feedback, so candidates can choose before paying."
 datePublished: 2026-11-26T14:45:43.069Z
 cuid: cmwxo02su000107l8g816fjrk
 slug: hirevue-game-prep-compared-jobtestprep-vs-gametestprep-vs-game-assessment-prep-vs-graduates-first-vs
