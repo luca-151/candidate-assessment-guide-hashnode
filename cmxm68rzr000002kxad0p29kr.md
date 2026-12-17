@@ -1,5 +1,6 @@
 ---
 title: "The resume that refuses to lie: the GyaanStack team on applying with AI without auto-applying"
+seoTitle: "GyaanStack Team Interview: Applying With AI"
 datePublished: 2026-12-13T18:22:50.277Z
 cuid: cmxm68rzr000002kxad0p29kr
 slug: the-resume-that-refuses-to-lie-gyaanstack-team-on-applying-with-ai
