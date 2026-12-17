@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/89d28d3b
 
 ---
 
-# Remote in name only: Mo Issa on the jobs you cannot actually take from your country
-
 > **How we treat this interview.** This is a feature in our Leaders in Hiring series. The answers below are Mo Issa's own words, lightly edited for clarity only. Every figure comes from Really Remote's own data, as he gave it. Where the data cannot answer a question, the text says so.
 
 ## Mo Issa, Founder, [Really Remote](https://reallyremote.co)
