@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/8ca48982
 
 ---
 
-# SHL, Aon and TestGorilla: non-game assessments, explained
-
 *Last checked: 29 November 2026 · 8 min read*
 
 > **How we cover this topic.** This is a comparison and explainer article. Every fact comes from a named source: the vendors' factsheets, their pricing pages or the preparation guides that checked them. Where formats vary by employer or version, the text says so. Prices are those published in November 2026 and should be rechecked at the time of use.
@@ -90,3 +88,9 @@ For candidates the practical difference is time. A full SHL battery, with Verify
 - Vendor comparison, August and September 2026: SHL shows a price list per report only after registration; Aon publishes no prices anywhere.
 - Preparation guides on Aon (cut-e), checked in autumn 2026: cut-e founded in Hamburg in 2002, acquired by Aon in May 2017; MapTQ platform; scales modules of 5 to 15 minutes; formula score with penalty for errors; results in percentiles; employers including Deutsche Bank, BNP Paribas, Nomura and UBS.
 - TestGorilla pricing page, checked 9 November 2026: free plan with 10 credits a month; Core from 215 dollars a month; Plus from 520 dollars a month; over 350 tests; up to 5 tests per assessment; G2 with 4.5 out of 5 and over 1,400 reviews.
+
+## More from Candidate Assessment Guide
+
+- [Institutions](https://candidateassessmentguide.com/series/institutions)
+- [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
+- [Contact Candidate Assessment Guide](https://candidateassessmentguide.com/page/contact)
