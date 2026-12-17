@@ -1,6 +1,7 @@
 ---
 title: "Skills-Based Hiring in 2026: What Employers Say, What They Do, and What Candidates Should Know"
 seoTitle: "Skills-Based Hiring 2026: Promise vs Practice"
+seoDescription: "Skills-based hiring in 2026: 85% of employers say they hire on skills, yet fewer than 1 in 700 hires show it. What candidates should know now."
 datePublished: 2026-11-27T08:41:29.799Z
 cuid: cmwyqfjdw000002qhhu2j44qu
 slug: skills-based-hiring-2026-promise-numbers-gap
