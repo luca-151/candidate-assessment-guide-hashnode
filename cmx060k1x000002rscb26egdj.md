@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/b87274db
 
 ---
 
-# Josh Bersin: The Analyst Who Shapes What Employers Do Next
-
 *Last checked: 28 November 2026 · 9 min read*
 
 > **How we cover this.** This is a Leaders in Hiring profile. Every fact comes from a named public source, listed at the end, and the profile says where a claim is an interpretation rather than a documented fact. No quotes are invented and no views are attributed to Josh Bersin that he has not published himself.
@@ -99,3 +97,9 @@ There is a fair criticism to make here, and it should be stated plainly. Analyst
 - The Josh Bersin Company, Galileo and Galileo Learn pages, [joshbersin.com](http://joshbersin.com), 2026.
 - Irresistible: The Seven Secrets of the World's Most Enduring, Employee-Focused Organizations, 2022.
 - Superpowered: How AI Unlocks the Superpower of People, Leadership, and Teams, published October 2026.
+
+## More from Candidate Assessment Guide
+
+- [Contact Candidate Assessment Guide](https://candidateassessmentguide.com/page/contact)
+- [Your featured badge](https://candidateassessmentguide.com/page/featured-badge)
+- [Featured on](https://candidateassessmentguide.com/page/featured-on)
