@@ -1,14 +1,13 @@
 ---
 title: "One-Way Video Interviews Compared: HireVue vs Spark Hire vs Talview vs VidCruiter"
 seoTitle: "One-Way Video Interviews Compared: 4 Platforms"
+seoDescription: "One-way video interviews compared: HireVue, Spark Hire, Talview and VidCruiter on timing, retakes, AI scoring, practice and what employers see."
 datePublished: 2026-11-26T15:20:09.968Z
 cuid: cmwxp8dms000108l8dckd11t9
 slug: one-way-video-interviews-compared-hirevue-vs-spark-hire-vs-talview-vs-vidcruiter
 cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/517eaeec-e07f-4314-abb5-ed7e72aa8e15.jpg
 
 ---
-
-# One-Way Video Interviews Compared: HireVue vs Spark Hire vs Talview vs VidCruiter
 
 *Last checked: 26 November 2026 · 12 min read*
 
