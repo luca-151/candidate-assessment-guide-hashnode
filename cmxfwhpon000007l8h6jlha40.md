@@ -1,6 +1,7 @@
 ---
 title: "Remote in name only: Mo Issa on the jobs you cannot actually take from your country"
 seoTitle: "Remote in Name Only: Mo Issa Interview"
+seoDescription: "Mo Issa of Really Remote on remote jobs in name only: the location fine print candidates must check before applying from their own country today."
 datePublished: 2026-12-09T09:03:13.957Z
 cuid: cmxfwhpon000007l8h6jlha40
 slug: remote-in-name-only-mo-issa-on-the-jobs-you-cannot-actually-take-from-your-country
