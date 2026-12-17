@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/b9db085d
 
 ---
 
-# Skills-Based Hiring in 2026: What Employers Say, What They Do, and What Candidates Should Know
-
 *Last checked: 27 November 2026 · 9 min read*
 
 > **How we cover this.** This is a category spotlight, not a comparison, so there is no scored ranking here. Every number below comes from a named source, and the text says which one. Where a figure comes from a vendor survey, the text says that too, because a testing company reporting that testing is popular deserves a sceptical read.
@@ -94,3 +92,9 @@ We will keep tracking the numbers as new surveys land, and we will say when a he
 - iCIMS Workforce Report, June 2025, as reported by [Research.com](http://Research.com).
 - Accenture apprenticeship programme reporting, 2026; IBM apprenticeship programme and IBM talent disclosures via CNBC; EY degree requirement removal, 2016.
 - Pennsylvania and Maryland state hiring changes, as reported in 2026.
+
+## More from Candidate Assessment Guide
+
+- [UK Graduate Hiring in 2026: 141 Applications per Vacancy](https://candidateassessmentguide.com/uk-graduate-hiring-2026-141-applications-per-vacancy)
+- [AI in hiring in 2026](https://candidateassessmentguide.com/ai-in-hiring-2026)
+- [Multiverse: the apprenticeship unicorn](https://candidateassessmentguide.com/multiverse-the-apprenticeship-unicorn-at-the-crossroads-of-degrees-and-skills)
