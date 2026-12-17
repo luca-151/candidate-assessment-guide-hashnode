@@ -1,5 +1,6 @@
 ---
 title: "Frida Polli: the neuroscientist who measures potential, not the CV"
+seoTitle: "Frida Polli Profile: Measuring Potential"
 datePublished: 2026-11-30T08:47:34.069Z
 cuid: cmx30ywgf000002pegspodj53
 slug: frida-polli-the-neuroscientist-who-measures-potential-not-cv
@@ -33,17 +34,17 @@ The product is a battery of 12 short neuroscience-based games, to be completed i
 
 Two choices defined the company's reputation. The first is the bias audit: the algorithms are checked for gender and ethnic bias, and in May 2018 pymetrics open-sourced its audit tool, Audit-AI. The second is the portability of results: the candidate's profile was reusable across employers, a kind of skills passport.
 
-![Frida Polli's career in six stages: from her Dartmouth degree in 1994 to Harver's acquisition of pymetrics in 2022](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-10-timeline.svg)
+![Frida Polli's career in six stages: from her Dartmouth degree in 1994 to Harver's acquisition of pymetrics in 2022](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-10-timeline.svg align="center")
 
 ## The numbers: funding, clients, awards
 
 pymetrics raised a total of $56.6 million, according to Crunchbase, cited by AlleyWatch: after the 2013 seed, a Series A of $8 million in September 2017 led by Jazz Venture Partners, and a Series B of $40 million in 2018-2019 led by General Atlantic, with Salesforce Ventures and Workday Ventures.
 
-In 2018, the peak year of the company's communications, pymetrics claimed over 60 enterprise clients and more than one million candidates assessed. Among the clients cited in public sources: Unilever, LinkedIn, Accenture, Microsoft, Goldman Sachs, JPMorgan Chase, BCG, Bain, EY, PwC, Blackstone, McDonald's, Tesla, Hyatt, AB InBev, Booking.com, Peloton and Valvoline. The company claimed, as 2018 company data, up to 20% more diversity in hiring and up to 65% more retention in some cases: these are company claims, not independent measurements.
+In 2018, the peak year of the company's communications, pymetrics claimed over 60 enterprise clients and more than one million candidates assessed. Among the clients cited in public sources: Unilever, LinkedIn, Accenture, Microsoft, Goldman Sachs, JPMorgan Chase, BCG, Bain, EY, PwC, Blackstone, McDonald's, Tesla, Hyatt, AB InBev, [Booking.com](http://Booking.com), Peloton and Valvoline. The company claimed, as 2018 company data, up to 20% more diversity in hiring and up to 65% more retention in some cases: these are company claims, not independent measurements.
 
 The awards came quickly: CNBC Upstart 100 in 2018, World Economic Forum Technology Pioneer in 2018, Forbes AI 50 in 2019, Inc. 5000 in 2019. In 2019 Polli entered the Inc. Top 100 Female Founders list and in 2020 the Entrepreneur Top 100 Powerful Women list.
 
-![pymetrics in numbers: 12 games in 25 minutes, 9 soft skill areas, $56.6 million raised, over one million candidates assessed by 2018](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-10-numbers.svg)
+![pymetrics in numbers: 12 games in 25 minutes, 9 soft skill areas, $56.6 million raised, over one million candidates assessed by 2018](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-10-numbers.svg align="center")
 
 ## AI can be less biased than humans, if well designed
 
