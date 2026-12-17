@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/46718a9e
 
 ---
 
-# Reasonable adjustments: how to ask, provider by provider
-
 *Last checked: 3 December 2026 · 9 min read*
 
 > **How we cover this topic.** This is an article in the Category Spotlights series. Every fact comes from a named public source: the assessment providers' official pages, employer guides and UK government statistics. Where sources disagree, the text says so. We do not attribute to anyone words they have not published.
@@ -131,3 +129,9 @@ And if the request is refused or ignored, remember that a refusal must be explai
 - Institute of Student Employers, 2026: Sky and Cappfinity, Best Assessment and Selection Process award at the ISE Awards 2025, accessibility built in from the start.
 - Clyde & Co, "Support and Accessibility Assessment Process", guide checked December 2026: Cappfinity platform screen-reader compatible, Tailored Adjustment Plan for interns.
 - AIG, Students and Graduates page, checked December 2026: adjustment requests directly in HireVue.
+
+## More from Candidate Assessment Guide
+
+- [Your featured badge](https://candidateassessmentguide.com/page/featured-badge)
+- [Featured on](https://candidateassessmentguide.com/page/featured-on)
+- [UK Graduate Hiring in 2026: 141 Applications per Vacancy](https://candidateassessmentguide.com/uk-graduate-hiring-2026-141-applications-per-vacancy)
