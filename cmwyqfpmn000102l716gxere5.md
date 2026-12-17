@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/26da8aa1
 
 ---
 
-# UK Graduate Hiring in 2026: 141 Applications per Vacancy
-
 *Last checked: 27 November 2026 · 7 min read*
 
 > **How we cover this.** This is a data-led hiring market piece. Every figure comes from a named survey or dataset, with the publisher and the date, and the text says where two sources disagree rather than picking the friendlier number.
@@ -20,6 +18,8 @@ UK graduate hiring grew 4% in 2025/26, after falling 8% the year before. That is
 Read one line further and the headline starts to come apart. The growth came from a small number of large employers: without them, hiring grew 0.8%, and the typical employer's intake did not change at all. 45% of employers increased graduate hiring, 15% held it level, and 40% cut it. This is a market moving in two directions at once, and which direction you face depends on which employers you apply to.
 
 And then there is the number that defines the year for candidates: **141 applications for every graduate vacancy**, the highest figure the ISE has recorded since it began tracking graduate recruitment more than 30 years ago. Two decades ago the figure was 38. In 2022/23 it was 86. It sat at 140 for two cycles before this year's 141.
+
+![Applications per vacancy: digital and IT 205, London graduate roles 172, financial and professional services 158, UK graduate average 141, apprenticeship 96](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-05-competition.svg)
 
 ## Where the applications land
 
@@ -36,6 +36,8 @@ There is a second dataset that tells a different story, and it deserves the same
 Both numbers can be true, because they count different things. The ISE counts hires made by the large employers that answer its survey, and those employers are still hiring. Adzuna counts vacancies advertised on the open market, and that pool has shrunk sharply. The gap between them is itself informative: the graduate market is concentrating in a smaller number of large employers running structured schemes, while the broader advertised market contracts. Candidates who apply only through advertised vacancies see a much smaller market than candidates who also target employers' own schemes directly.
 
 The US picture, for comparison, is brighter on paper: NACE, the US National Association of Colleges and Employers, reported that US employers planned 5.6% more graduate hires. But the competition dynamic is the same, and the UK figures show where the pressure concentrates.
+
+![A market split in two: 45% of employers increased hiring, 15% held level, 40% cut hiring](https://raw.githubusercontent.com/luca-151/candidate-assessment-guide-hashnode/main/images/article-05-split.svg)
 
 ## AI is now part of almost every application
 
@@ -71,3 +73,9 @@ The ISE's 2025 survey gave a median starting salary of £33,000 for graduates. T
 - Adzuna graduate vacancy counts, September 2026, as reported in 2026.
 - National Association of Colleges and Employers (NACE), graduate hiring outlook, 2026, as reported in 2026.
 - EDF graduate scheme applications, 2026, as reported in 2026.
+
+## More from Candidate Assessment Guide
+
+- [Featured on](https://candidateassessmentguide.com/page/featured-on)
+- [UK Graduate Hiring in 2026: 141 Applications per Vacancy](https://candidateassessmentguide.com/uk-graduate-hiring-2026-141-applications-per-vacancy)
+- [AI in hiring in 2026](https://candidateassessmentguide.com/ai-in-hiring-2026)
