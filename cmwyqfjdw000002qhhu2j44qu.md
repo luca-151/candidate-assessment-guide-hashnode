@@ -100,3 +100,7 @@ We will keep tracking the numbers as new surveys land, and we will say when a he
 - [UK Graduate Hiring in 2026: 141 Applications per Vacancy](https://candidateassessmentguide.com/uk-graduate-hiring-2026-141-applications-per-vacancy)
 - [AI in hiring in 2026](https://candidateassessmentguide.com/ai-in-hiring-2026)
 - [Multiverse: the apprenticeship unicorn](https://candidateassessmentguide.com/multiverse-the-apprenticeship-unicorn-at-the-crossroads-of-degrees-and-skills)
+
+## Related reading
+
+- [Adam Grant: the psychologist who measured generosity at work](https://candidateassessmentguide.com/adam-grant-the-psychologist-who-measured-generosity-at-work)
