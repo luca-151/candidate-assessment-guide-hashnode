@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/1c10d93a
 
 ---
 
-# Adam Grant: the psychologist who measured generosity at work
-
 *Last checked: 2 December 2026 · 9 min read*
 
 > **How we cover this topic.** This is a profile in the Leaders in Hiring series. Every fact comes from a named public source: universities, scientific journals, published interviews and verifiable press. Where sources disagree, the text says so. We do not attribute to anyone words they have not published.
@@ -70,3 +68,9 @@ Beyond his books, Grant hosts two podcasts, *WorkLife*, produced by TED, and *Re
 - Thinkers50, profile of Adam Grant: second most influential management thinker in the world in 2023, over 30 million TED talk views.
 - Grant et al., *Organizational Behavior and Human Decision Processes*, 2007: the call centre study, 39 callers, 142% more time on the phone and 171% more funds.
 - SparkNotes, profile of the author of *Think Again*: best Wharton professor from 2011 to 2017, co-founder of Give and Take, Inc. in 2017.
+
+## More from Candidate Assessment Guide
+
+- [UK Graduate Hiring in 2026: 141 Applications per Vacancy](https://candidateassessmentguide.com/uk-graduate-hiring-2026-141-applications-per-vacancy)
+- [AI in hiring in 2026](https://candidateassessmentguide.com/ai-in-hiring-2026)
+- [Multiverse: the apprenticeship unicorn](https://candidateassessmentguide.com/multiverse-the-apprenticeship-unicorn-at-the-crossroads-of-degrees-and-skills)
