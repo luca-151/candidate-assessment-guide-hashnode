@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/0b0d8b42
 
 ---
 
-# Frida Polli: the neuroscientist who measures potential, not the CV
-
 *Last checked: 30 November 2026 · 9 min read*
 
 > **How we cover this topic.** This is a profile in the Leaders in Hiring series. Every fact comes from a named public source: the company's pages, universities, published interviews and verifiable press. Where sources disagree, the text says so. We do not attribute to anyone words they have not published.
@@ -80,3 +78,9 @@ Since 2023 Polli has founded Alethia AI, dedicated to ethical and transparent AI
 - AlleyWatch, August 2022: total raised $56.6 million, seed, Series A and Series B rounds with investors and dates.
 - Nasdaq Entrepreneurial Center, interview of 26 April 2018: the founding story and Polli's profile as a founder.
 - MIT, December 2024: Polli and pymetrics' role in New York's Local Law 144, in force since July 2023.
+
+## More from Candidate Assessment Guide
+
+- [Category Spotlights](https://candidateassessmentguide.com/series/category-spotlights)
+- [Institutions](https://candidateassessmentguide.com/series/institutions)
+- [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
