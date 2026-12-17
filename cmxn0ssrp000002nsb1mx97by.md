@@ -81,3 +81,9 @@ The Fast Stream is a small, shrinking, intensely contested leadership programme 
 - Civil Service Careers, Fast Stream how to apply, online tests, assessment centre, final selection board and reasonable adjustments pages: <https://www.civil-service-careers.gov.uk/fast-stream/fs-how-to-apply/>
 - Institute for Government, Civil service fast stream explainer, updated 9 February 2026: <https://www.instituteforgovernment.org.uk/explainer/civil-service-fast-stream>
 - Civil Service World, Fast Stream recruitment continues to fall but interest remains high, 2026: <https://www.civilserviceworld.com/professions/article/fast-stream-recruitment-continues-to-fall-but-interest-remains-high>
+
+## More from Candidate Assessment Guide
+
+- [Institutions](https://candidateassessmentguide.com/series/institutions)
+- [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
+- [Contact Candidate Assessment Guide](https://candidateassessmentguide.com/page/contact)
