@@ -1,6 +1,7 @@
 ---
 title: "AI in hiring in 2026: what employers detect and what gets candidates flagged"
 seoTitle: "AI in Hiring 2026: Detection and Candidate Flags"
+seoDescription: "AI in hiring in 2026: what employers detect, what gets candidates flagged, and how New York, Illinois and EU law now govern the tools used today."
 datePublished: 2026-11-29T08:45:25.095Z
 cuid: cmx1lgaa3000008jp7sw84ik4
 slug: ai-in-hiring-2026
