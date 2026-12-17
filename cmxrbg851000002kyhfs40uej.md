@@ -89,3 +89,8 @@ Casper measures how you judge situations, the same way for everyone, and hands p
 - [Category Spotlights](https://candidateassessmentguide.com/series/category-spotlights)
 - [Institutions](https://candidateassessmentguide.com/series/institutions)
 - [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
+
+## Related reading
+
+- [Reasonable adjustments: how to ask, provider by provider](https://candidateassessmentguide.com/reasonable-adjustments-how-to-ask-provider-by-provider)
+- [SHL, Aon and TestGorilla: non-game assessments, explained](https://candidateassessmentguide.com/shl-aon-testgorilla-non-game-assessments-explained)
