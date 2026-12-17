@@ -121,3 +121,8 @@ The common thread is asymmetry. Employers see scores, rankings and flags. Candid
 - [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
 - [Contact Candidate Assessment Guide](https://candidateassessmentguide.com/page/contact)
 - [Your featured badge](https://candidateassessmentguide.com/page/featured-badge)
+
+## Related reading
+
+- [Frida Polli: the neuroscientist who measures potential, not the CV](https://candidateassessmentguide.com/frida-polli-the-neuroscientist-who-measures-potential-not-cv)
+- [Josh Bersin: The Analyst Who Shapes What Employers Do Next](https://candidateassessmentguide.com/josh-bersin-the-analyst-who-shapes-what-employers-do-next)
