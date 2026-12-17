@@ -7,8 +7,6 @@ cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/f68385f5
 
 ---
 
-# Ghost jobs, measured: Adam Shanin on the postings that never hire
-
 > **How we treat this interview.** This is a feature in our Leaders in Hiring series. The answers below are Adam Shanin's own words, lightly edited for clarity only. Every figure comes from Jobs Every Hour's own data, published under CC BY 4.0 with a link to the source page. Where the data cannot answer a question, the text says so.
 
 ## Adam Shanin, Founder, [Jobs Every Hour](https://jobseveryhour.com)
