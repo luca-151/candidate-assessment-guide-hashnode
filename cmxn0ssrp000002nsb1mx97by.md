@@ -1,5 +1,6 @@
 ---
 title: "The Civil Service Fast Stream: Britain's most competitive graduate door"
+seoTitle: "Civil Service Fast Stream Explained"
 datePublished: 2026-12-14T08:38:12.896Z
 cuid: cmxn0ssrp000002nsb1mx97by
 slug: civil-service-fast-stream-britains-most-competitive-graduate-door
