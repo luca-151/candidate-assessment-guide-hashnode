@@ -1,5 +1,6 @@
 ---
 title: "Ghost jobs, measured: Adam Shanin on the postings that never hire"
+seoTitle: "Ghost Jobs: Adam Shanin Interview"
 datePublished: 2026-12-07T11:17:25.537Z
 cuid: cmxd6ekyz000102rn44dp6je6
 slug: ghost-jobs-measured-adam-shanin-on-the-postings-that-never-hire
