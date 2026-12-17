@@ -83,3 +83,9 @@ Casper measures how you judge situations, the same way for everyone, and hands p
 - Kira Talent, Can I practice before my Kira assessment or live interview? <https://support.kiratalent.com/article/199-can-i-practice-before-my-kira-assessment-or-live-interview>
 - Kira Talent, How to prepare for your Kira assessment or interview: <https://support.kiratalent.com/article/95-nine-tips-to-prepare-for-kira>
 - Kira Talent, Finding help while completing Kira: <https://support.kiratalent.com/article/29-finding-help-while-completing-kira>
+
+## More from Candidate Assessment Guide
+
+- [Category Spotlights](https://candidateassessmentguide.com/series/category-spotlights)
+- [Institutions](https://candidateassessmentguide.com/series/institutions)
+- [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
