@@ -87,3 +87,8 @@ The Fast Stream is a small, shrinking, intensely contested leadership programme 
 - [Institutions](https://candidateassessmentguide.com/series/institutions)
 - [The Hiring Market](https://candidateassessmentguide.com/series/the-hiring-market)
 - [Contact Candidate Assessment Guide](https://candidateassessmentguide.com/page/contact)
+
+## Related reading
+
+- [Deloitte BrightStart: entering a Big Four without a degree](https://candidateassessmentguide.com/deloitte-brightstart-entering-a-big-four-without-a-degree)
+- [Google apprenticeships: entering Big Tech without a degree](https://candidateassessmentguide.com/google-apprenticeships-entering-big-tech-without-a-degree)
