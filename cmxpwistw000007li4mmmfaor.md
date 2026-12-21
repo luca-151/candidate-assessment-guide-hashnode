@@ -4,11 +4,14 @@ seoTitle: "Nexframe: Tosin Hammed Interview"
 datePublished: 2026-12-16T09:01:46.471Z
 cuid: cmxpwistw000007li4mmmfaor
 slug: the-master-cv-is-where-you-remember-tosin-hammed-on-nexframe-and-honest-evidence
+cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/b15dac30-ea3f-4078-a9a9-b5b217e1c6bf.png
 tags: artificial-intelligence, hiring, careers
 
 ---
 
 Tosin Hammed is the founder and software engineer of [Nexframe AI](https://nexframeai.io) in Lagos, Nigeria. [Nexframe Resume](https://resume.nexframeai.io) tailors a CV and cover letter to each role, with interview practice and application tracking. Around it sit [Nexframe Opportunities](https://opportunities.nexframeai.io), where job and scholarship listings are checked before they go live, and more than 100 plain-English guides, many for candidates with little formal experience.
+
+![Nexframe logo](https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/6e7ab456-8bd8-41d9-9c24-aedb6cb96a11.png align="center")
 
 ## What were candidates in Nigeria and similar markets struggling with?
 
