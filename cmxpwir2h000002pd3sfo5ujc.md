@@ -4,11 +4,14 @@ seoTitle: "Versume: Abhishek Choudhary Interview"
 datePublished: 2026-12-16T09:01:44.169Z
 cuid: cmxpwir2h000002pd3sfo5ujc
 slug: a-resume-is-a-query-not-a-document-abhishek-choudhary-on-versume-and-version-control-for-cvs
+cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/c72afb06-7cc6-4ddb-935f-b09827d38c4b.png
 tags: artificial-intelligence, hiring, careers
 
 ---
 
 Abhishek Choudhary is the maker of [Versume](https://www.producthunt.com/products/versume), a free, local-first resume builder that treats a CV like a codebase: immutable versions, named branches, composition on a visual node canvas, and a WebAssembly pdfTeX engine that compiles real PDFs in the browser. There is no account and no server for the compile path; state lives in IndexedDB with full-history export. He launched it free on Product Hunt for people who already manage their work like source code.
+
+![Versume logo](https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/f370cb27-82b0-47e3-9fdc-3e15da010752.png align="center")
 
 ## What problem does version control solve for a CV?
 
