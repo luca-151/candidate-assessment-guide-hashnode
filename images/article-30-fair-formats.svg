@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="700" viewBox="0 0 1200 700">
+<rect width="1200" height="700" fill="#FAF6EF"/>
+<text x="70" y="85" font-family="Helvetica, Arial, sans-serif" font-size="23" letter-spacing="5" fill="#8C2F39">CAREER FAIRS, BY FORMAT</text>
+<text x="70" y="145" font-family="Georgia, 'Times New Roman', serif" font-size="44" fill="#1A1A1A">In person is the default again</text>
+<text x="70" y="225" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Career centres holding in-person fairs, 2024-25</text>
+<rect x="70" y="245" width="845" height="42" fill="#8C2F39"/>
+<text x="935" y="276" font-family="Georgia, serif" font-size="30" fill="#1A1A1A">93.9%</text>
+<text x="70" y="340" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Holding virtual fairs</text>
+<rect x="70" y="360" width="299" height="42" fill="#C9BBA6"/>
+<text x="385" y="391" font-family="Georgia, serif" font-size="30" fill="#1A1A1A">33.2%</text>
+<text x="70" y="455" font-family="Helvetica, Arial, sans-serif" font-size="22" fill="#1A1A1A">Holding hybrid fairs</text>
+<rect x="70" y="475" width="57" height="42" fill="#5A544C"/>
+<text x="143" y="506" font-family="Georgia, serif" font-size="30" fill="#1A1A1A">6.3%</text>
+<text x="70" y="590" font-family="Georgia, 'Times New Roman', serif" font-size="29" fill="#1A1A1A">Median attendance in 2023-24: 700 students in person, 93 virtual.</text>
+<text x="70" y="645" font-family="Helvetica, Arial, sans-serif" font-size="19" fill="#5A544C">Source: NACE 2024-25 Career Services Benchmarks, checked 21 December 2026.</text>
+</svg>
