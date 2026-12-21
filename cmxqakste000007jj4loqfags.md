@@ -4,11 +4,14 @@ seoTitle: "CVPress: Abdelfattah Ragab Interview"
 datePublished: 2026-12-16T15:35:14.371Z
 cuid: cmxqakste000007jj4loqfags
 slug: the-cv-is-only-a-container-abdelfattah-ragab-on-building-cvpress-around-the-finished-page
+cover: https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/a68fbecb-1489-49cf-90b5-b959d25bbb31.jpg
 tags: artificial-intelligence, hiring, careers
 
 ---
 
 Abdelfattah Ragab is the founder of [CVPress](https://cvpress.app/), a CV and cover letter builder built around a live A4 preview, separate versions for separate roles, and a free complete CV with no watermark. Users can also publish their CV at a dedicated web address while retaining control over its visibility and the contact details displayed; CVs are private by default. A software engineer with more than 15 years of experience, he argues that a CV is a professional document, not a design project, and that candidates should spend their time on what they have actually done rather than on margins, fonts and page breaks.
+
+![CVPress logo](https://cdn.hashnode.com/uploads/covers/6b08293e575ddf024f3392f4/60a7b487-e467-4488-8c75-866fa93d53cb.png align="center")
 
 ## Why a live A4 preview?
 
