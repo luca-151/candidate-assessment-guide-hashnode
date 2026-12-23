@@ -33,6 +33,8 @@ The TestGorilla survey shows where most employers sit on that spectrum. 76% use 
 
 For a small employer, the shift also changes the maths behind a hire. Before a posting goes out, the cost of the role, the payroll behind it and the price of getting it wrong all need working out, and free [hr calculators](https://smallhrtools.com/) can run those figures in a few minutes.
 
+For wider reading on recruitment practice, interview processes and HR technology, [HR Greh](https://hrgreh.com/) publishes practical guidance for employers and candidates.
+
 None of this makes skills-based hiring a fiction. It makes it a partial reform, and candidates who understand which end of the spectrum an employer sits on have a large advantage over candidates who take the headline at face value.
 
 ## The gap between policy and practice
